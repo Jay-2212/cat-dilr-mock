@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "generated_on": "2026-07-24",
+  "scope": "Public CAT DILR papers from 2017 and earlier; extraction completed where source quality allowed lossless conversion.",
+  "totals": {
+    "sets": 16,
+    "questions": 64
+  },
+  "counts_by_year": {
+    "2017": {
+      "sets": 16,
+      "questions": 64,
+      "DI": 6,
+      "LR": 10
+    }
+  },
+  "sets": [
+    {
+      "set_id": "cat-2017-s1-01",
+      "year": 2017,
+      "slot": 1,
+      "title": "Fast Food Joint",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-1-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s1-02",
+      "year": 2017,
+      "slot": 1,
+      "title": "Kids Survey",
+      "section": "DI",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-1-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s1-03",
+      "year": 2017,
+      "slot": 1,
+      "title": "Common Entrance Test",
+      "section": "DI",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-1-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s1-04",
+      "year": 2017,
+      "slot": 1,
+      "title": "Simple Happiness Index",
+      "section": "DI",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-1-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s1-05",
+      "year": 2017,
+      "slot": 1,
+      "title": "Team Project",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-1-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s1-06",
+      "year": 2017,
+      "slot": 1,
+      "title": "Chessboard",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-1-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s1-07",
+      "year": 2017,
+      "slot": 1,
+      "title": "Airlines Company",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-1-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s1-08",
+      "year": 2017,
+      "slot": 1,
+      "title": "Cars Travel Route",
+      "section": "DI",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-1-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s2-01",
+      "year": 2017,
+      "slot": 2,
+      "title": "Funky Pizzeria",
+      "section": "DI",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-2-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s2-02",
+      "year": 2017,
+      "slot": 2,
+      "title": "Electives",
+      "section": "DI",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-2-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s2-03",
+      "year": 2017,
+      "slot": 2,
+      "title": "Assets",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-2-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s2-04",
+      "year": 2017,
+      "slot": 2,
+      "title": "Dorms",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-2-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s2-05",
+      "year": 2017,
+      "slot": 2,
+      "title": "Tea Tasting",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-2-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s2-06",
+      "year": 2017,
+      "slot": 2,
+      "title": "Chessboard",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-2-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s2-07",
+      "year": 2017,
+      "slot": 2,
+      "title": "Eight Friends",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-2-dilr.json"
+    },
+    {
+      "set_id": "cat-2017-s2-08",
+      "year": 2017,
+      "slot": 2,
+      "title": "Security Scan",
+      "section": "LR",
+      "question_count": 4,
+      "data_file": "data/cat-2017-slot-2-dilr.json"
+    }
+  ],
+  "source_status": [
+    {
+      "year": 2013,
+      "status": "downloaded_not_extracted",
+      "reason": "Careers360 PDF is image-only and lacks machine-readable set boundaries."
+    },
+    {
+      "year": 2014,
+      "status": "downloaded_not_extracted",
+      "reason": "Careers360 PDF is image-only and lacks machine-readable set boundaries."
+    },
+    {
+      "year": 2015,
+      "status": "downloaded_not_extracted",
+      "reason": "PDF text layer begins with solutions and is not reliable enough for lossless set extraction."
+    },
+    {
+      "year": 2016,
+      "status": "downloaded_not_extracted",
+      "reason": "Careers360 PDF is image-only and lacks machine-readable set boundaries."
+    },
+    {
+      "year": 2017,
+      "status": "extracted",
+      "sets": 16
+    }
+  ],
+  "validation": {
+    "valid_json": true,
+    "duplicate_set_ids": [],
+    "all_sets_have_four_questions": true,
+    "all_questions_have_answers": true
+  }
+}

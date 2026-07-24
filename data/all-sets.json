@@ -1,0 +1,2274 @@
+{
+  "schema_version": "1.0",
+  "sets": [
+    {
+      "set_id": "cat-2017-s1-01",
+      "year": 2017,
+      "slot": 1,
+      "title": "Fast Food Joint",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two\nemployees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10\nminutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of\nthese items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions\nof fries at a time, and take 5 minutes irrespective of the number of portions. The fryer does not need\nan employee to constantly attend to it, and we can ignore time taken by an employee to start and stop\nthe fryer; thus, an employee can be engaged in preparing other items while the frying is on. However,\nfries cannot be prepared in anticipation of future orders.\nHealthy Bites wishes to serve the orders as early as possible. The individual items in any orders are\nserved as and when ready; however, the order is considered to be completely served only when all\nthe items of that order are served.\nThe table below gives the orders of three clients and the times at which they placed their orders:",
+      "structured_data": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "ClientNo.",
+              "Time",
+              "Order"
+            ],
+            [
+              "1",
+              "10:00",
+              "1 burger, 3 portions of fries, 1order of ice cream"
+            ],
+            [
+              "2",
+              "10:05",
+              "2 portions of fries,1 order of ice cream"
+            ],
+            [
+              "3",
+              "10:07",
+              "1 burger,1 portion of fries"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "",
+              "7 Question Paper",
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-1-set-01.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "At what time is the order placed by client 1 completely served?",
+          "options": [
+            {
+              "label": "A",
+              "text": "10:17"
+            },
+            {
+              "label": "B",
+              "text": "10:10"
+            },
+            {
+              "label": "C",
+              "text": "10:15"
+            },
+            {
+              "label": "D",
+              "text": "10:20"
+            }
+          ],
+          "correct_answer": "10:10",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "At what is the order placed by client 3 completely served?",
+          "options": [
+            {
+              "label": "A",
+              "text": "10:35"
+            },
+            {
+              "label": "B",
+              "text": "10:22"
+            },
+            {
+              "label": "C",
+              "text": "10:25"
+            },
+            {
+              "label": "D",
+              "text": "10:17\nSuppose the employees are allowed to process multiple orders at a time, but the preference\nwould be to finish orders of clients who placed their orders earlier."
+            }
+          ],
+          "correct_answer": "10:25",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "At what time is the order placed by client 2 completely served?",
+          "options": [
+            {
+              "label": "A",
+              "text": "10:10"
+            },
+            {
+              "label": "B",
+              "text": "10:12"
+            },
+            {
+              "label": "C",
+              "text": "10:15"
+            },
+            {
+              "label": "D",
+              "text": "10:17\nSuppose the employees are allowed to process multiple orders at a time, but the preference\nwould be to finish orders of clients who placed their orders earlier."
+            }
+          ],
+          "correct_answer": "10:10",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "Also assume that the fourth client came in only at 10:35. Between 10:00 and 10:30, for how\nmany minutes is exactly one of the employees idle?",
+          "options": [
+            {
+              "label": "A",
+              "text": "7"
+            },
+            {
+              "label": "B",
+              "text": "10"
+            },
+            {
+              "label": "C",
+              "text": "15"
+            },
+            {
+              "label": "D",
+              "text": "23"
+            }
+          ],
+          "correct_answer": "10",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-1%29.pdf",
+        "page_references": [
+          7,
+          8
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 2
+      }
+    },
+    {
+      "set_id": "cat-2017-s1-02",
+      "year": 2017,
+      "slot": 1,
+      "title": "Kids Survey",
+      "section": "DI",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "A study to look at the early learning of rural kids was carried out in a number of village spanning three\nstates, chosen from the North East (NE), the West (W) and the South (S). 50 four-year old kids each\nwere sampled from each of the 150 villages from NE, 250 villages from W and 200 villages from S. It\nwas found that of the 30000 surveyed kids 55% studied in primary schools run by government (G),\n37% in private schools (P) while the remaining 8% did not go to school (O).\nThe kids surveyed were further divided into two groups based on whether their mothers dropped out\nof school before completing primary education or not. The table below gives the number of kids in\ndifferent type of schools for mothers who dropped out of school before completing primary\neducation:\nIt is also known that:\n1. In S, 60% of the surveyed kids were in G. Moreover, in S, all surveyed kids whose mothers had\ncompleted primary education were in school.\n2. In NE, among the O kids, 50% had mothers who had dropped out before completing primary\neducation.\n3. The number of kids in G in NE was the same as the number of kids in G in W.",
+      "structured_data": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "",
+              "G",
+              "P",
+              "O",
+              "Total"
+            ],
+            [
+              "NE",
+              "4200",
+              "500",
+              "300",
+              "5000"
+            ],
+            [
+              "W",
+              "4200",
+              "1900",
+              "1200",
+              "7300"
+            ],
+            [
+              "S",
+              "5100",
+              "300",
+              "300",
+              "5700"
+            ],
+            [
+              "Total",
+              "13500",
+              "2700",
+              "1800",
+              "18000"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-1-set-02.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "What percentage of kids from S were studying in P?",
+          "options": [
+            {
+              "label": "A",
+              "text": "37%"
+            },
+            {
+              "label": "B",
+              "text": "6%"
+            },
+            {
+              "label": "C",
+              "text": "79%"
+            },
+            {
+              "label": "D",
+              "text": "56%"
+            }
+          ],
+          "correct_answer": "37%",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "Among the kids in W whose mothers had completed primary education, how many were not\nin school?",
+          "options": [
+            {
+              "label": "A",
+              "text": "300"
+            },
+            {
+              "label": "B",
+              "text": "1200"
+            },
+            {
+              "label": "C",
+              "text": "1050"
+            },
+            {
+              "label": "D",
+              "text": "1500\nIn a follow up survey of the same kids two years later, it was found that all the kids were now in\nschool. Of the kids who were not in school earlier, in one region, 25% were in G now, whereas\nthe rest were enrolled in P; in the second region, all such kids were in G now; while in the third\nregion, 50% of such kids had now joined G while the rest had joined P. As a result, in all three\nregions put together, 50% of the kids who were earlier out of school had joined G. It was also\nseen that no surveyed kid had changed schools."
+            }
+          ],
+          "correct_answer": "300",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "What number of the surveyed kids now were in G in W?",
+          "options": [
+            {
+              "label": "A",
+              "text": "6000"
+            },
+            {
+              "label": "B",
+              "text": "5250"
+            },
+            {
+              "label": "C",
+              "text": "6750"
+            },
+            {
+              "label": "D",
+              "text": "6300"
+            }
+          ],
+          "correct_answer": "6000",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "What percentage of the surveyed kids in S, whose mothers had dropped out before\ncompleting primary education, were in G now?",
+          "options": [
+            {
+              "label": "A",
+              "text": "94.7%"
+            },
+            {
+              "label": "B",
+              "text": "89.5%"
+            },
+            {
+              "label": "C",
+              "text": "93.4%"
+            },
+            {
+              "label": "D",
+              "text": "Cannot be determined"
+            }
+          ],
+          "correct_answer": "94.7%",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-1%29.pdf",
+        "page_references": [
+          9,
+          10
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 3
+      }
+    },
+    {
+      "set_id": "cat-2017-s1-03",
+      "year": 2017,
+      "slot": 1,
+      "title": "Common Entrance Test",
+      "section": "DI",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "Applicants for the doctoral programmes of Ambi Institute of Engineering (AIE) and Bambi Institute of\nEngineering (BIE) have to appear for a Common Entrance Test (CET). The test has three sections:\nPhysics (P), Chemistry (C), and Maths (M). Among those appearing for CET, those at or above the 80th\npercentile in at least two sections, and at or above the 90th percentile overall, are selected for\nAdvanced Entrance Test (AET) conducted by AIE. AET is used by AIE for final selection.\nFor the 200 candidates who are at or above the 90th percentile overall based on CET, the following are\nknown about their performance in CET:\n1. No one is below the 80th percentile in all 3 sections.\n2. 150 are at or above the 80th percentile in exactly two sections.\n3. The number of candidates at or above the 80th percentile only in P is the same as the number of\ncandidates at or above the 80th percentile only in C. The same is the number of candidates at or\nabove the 80th percentile only in M.\n4. Number of candidates below 80th percentile in P: Number of candidates below 80th percentile\nin C: Number of candidates below 80th percentile in M = 4:2:1.\nBIE uses a different process for selection. If any candidate is appearing in the AET by AIE, BIE considers\ntheir AET score for final selection provided the candidate is at or above the 80th percentile in P. Any\nother candidate at or above the 80th percentile in P in CET ,but who is not eligible for the AET, is\nrequired to appear in a separate test to be conducted by BIE for being considered for final selection.\nAltogether, there are 400 candidates this year who are at or above the 80th percentile in P.",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-1-set-03.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "What best can be concluded about the number of candidates sitting for the separate test for\nBIE who were at or above the 90th percentile overall in CET?",
+          "options": [
+            {
+              "label": "A",
+              "text": "3 or 10"
+            },
+            {
+              "label": "B",
+              "text": "10"
+            },
+            {
+              "label": "C",
+              "text": "5"
+            },
+            {
+              "label": "D",
+              "text": "7 or 10"
+            }
+          ],
+          "correct_answer": "3or 10",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "If the number of candidates who are at or above the 90th percentile overall and also at or\nabove the 80th percentile in all three sections in CET is actually a multiple of 5, what is the\nnumber of candidates who are at or above the 90th percentile overall and at or above the 80th\npercentile in both P and M in CET? (TITA)",
+          "options": [],
+          "correct_answer": "60",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "If the number of candidates who are at or above the 90th percentile overall and also at or\nabove the 80th percentile in all three sections in CET is actually a multiple of 5, then how many\ncandidates were shortlisted for the AET for AIE? (TITA)",
+          "options": [],
+          "correct_answer": "170",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "If the number of candidates who are at or above the 90th percentile overall and also are at or\nabove the 80th percentile in P in CET, is more than 100, how many candidates had to sit for the\nseparate test for BIE?",
+          "options": [
+            {
+              "label": "A",
+              "text": "299"
+            },
+            {
+              "label": "B",
+              "text": "310"
+            },
+            {
+              "label": "C",
+              "text": "321"
+            },
+            {
+              "label": "D",
+              "text": "330"
+            }
+          ],
+          "correct_answer": "299",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-1%29.pdf",
+        "page_references": [
+          6,
+          7
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 4
+      }
+    },
+    {
+      "set_id": "cat-2017-s1-04",
+      "year": 2017,
+      "slot": 1,
+      "title": "Simple Happiness Index",
+      "section": "DI",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "Simple Happiness index (SHI) of a country is computed on the basis of three parameters: social\nsupport (S), freedom to life choices (F) and corruption perception (C). Each of these three parameters\nis measured on a scale of 0 to 8 (integers only). A country is then categorized based on the total score\nobtained by summing the scores of ail the three parameters, as shown in the following table:\nFollowing diagram depicts the frequency distribution of the scores in S, F and C of 10 countries -\nAmda, Benga, Calla, Delma, Eppa, Varsa, Wanna, Xanda, Yanga and Zooma:",
+      "structured_data": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Total Score",
+              "0-4",
+              "5-8",
+              "9-13",
+              "14-19",
+              "20-24"
+            ],
+            [
+              "Category",
+              "Very Unhappy",
+              "Unhappy",
+              "Neutral",
+              "Happy",
+              "Very Happy"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-1-set-04.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "What is Amda's score in F? (TITA)",
+          "options": [],
+          "correct_answer": "1",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "What is Zooma's score in S? (TITA)",
+          "options": [],
+          "correct_answer": "6",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "Benga and Delma, two countries categorized as happy, are tied with the same total score.\nWhat is the maximum score they can have?",
+          "options": [
+            {
+              "label": "A",
+              "text": "14"
+            },
+            {
+              "label": "B",
+              "text": "15"
+            },
+            {
+              "label": "C",
+              "text": "16"
+            },
+            {
+              "label": "D",
+              "text": "17"
+            }
+          ],
+          "correct_answer": "15",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "If Benga scores 16 and Delma scores 15, then what is the maximum number of countries with\na score of 13?",
+          "options": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "1"
+            },
+            {
+              "label": "C",
+              "text": "2"
+            },
+            {
+              "label": "D",
+              "text": "3"
+            }
+          ],
+          "correct_answer": "1",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-1%29.pdf",
+        "page_references": [
+          11,
+          12
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 5
+      }
+    },
+    {
+      "set_id": "cat-2017-s1-05",
+      "year": 2017,
+      "slot": 1,
+      "title": "Team Project",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "There are 21 employees working in a division, out of whom 10 are special-skilled employees (SE) and\nthe remaining are regular skilled employees (RE). During the next five months, the division has to\ncomplete five projects every month. Out of the 25 projects, 5 projects are \"challenging\", while the\nremaining ones are \"standard\". Each of the challenging projects has to be completed in different\nmonths. Every month, five teams - T1, T2, T3, T4 and T5, work on one project each. T1, T2, T3, T4 and\nT5 are allotted the challenging project in the first, second, third, fourth and fifth month, respectively.\nThe team assigned the challenging project has one more employee than the rest.\nIn the first month, T1 has one more SE than T2, T2 has one more SE than T3, T3 has one more SE than\nT4, and T4 has one more SE than T5. Between two successive months, the composition of the teams\nchanges as follows:\na. The team allotted the challenging project, gets two SE from the team which was allotted the\nchallenging project in the previous month. In exchange, one RE is shifted from the former team to the\nlatter team.\nb. After the above exchange, if T1 has any SE and T5 has any RE, then one SE is shifted from T1 to T5,\nand one RE is shifted from T 5 to T1. Also, if T2 has any SE and T4 has any RE, then one SE is shifted\nfrom T2 to T4, and one RE is shifted from T4 to T2.\nEach standard project has a total of 100 credit points, while each challenging project has 200 credit\npoints. The credit points are equally shared between the employees included in that team.",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-1-set-05.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "The number of times in which the composition of team T2 and the number of times in which\ncomposition of team T4 remained unchanged in two successive months are:",
+          "options": [
+            {
+              "label": "A",
+              "text": "(2, 1)"
+            },
+            {
+              "label": "B",
+              "text": "(1, 0)"
+            },
+            {
+              "label": "C",
+              "text": "(0, 0)"
+            },
+            {
+              "label": "D",
+              "text": "(1, 1)"
+            }
+          ],
+          "correct_answer": "(1,0)",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "The number of SE in T1 and T5 for the projects in the third month are, respectively:",
+          "options": [
+            {
+              "label": "A",
+              "text": "(0, 2)"
+            },
+            {
+              "label": "B",
+              "text": "(0, 3)"
+            },
+            {
+              "label": "C",
+              "text": "(1, 2)"
+            },
+            {
+              "label": "D",
+              "text": "(1, 3)"
+            }
+          ],
+          "correct_answer": "(0,2)",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "Which of the following CANNOT be the total credit points earned by any employee from the\nprojects?",
+          "options": [
+            {
+              "label": "A",
+              "text": "140"
+            },
+            {
+              "label": "B",
+              "text": "150"
+            },
+            {
+              "label": "C",
+              "text": "170"
+            },
+            {
+              "label": "D",
+              "text": "200"
+            }
+          ],
+          "correct_answer": "150",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "One of the employees named Aneek scored 185 points. Which of the following CANNOT be\ntrue?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Aneek worked only in teams T1, T2, T3, and T4"
+            },
+            {
+              "label": "B",
+              "text": "Aneek worked only in teams T1, T2, T4, and T5"
+            },
+            {
+              "label": "C",
+              "text": "Aneek worked only in teams T2, T3, T4, and T5"
+            },
+            {
+              "label": "D",
+              "text": "Aneek worked only in teams T1, T3, T4, and T5"
+            }
+          ],
+          "correct_answer": "AneekworkedonlyinteamsT1,T3,T4,andT5",
+          "correct_option": "D",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-1%29.pdf",
+        "page_references": [
+          14,
+          15
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 7
+      }
+    },
+    {
+      "set_id": "cat-2017-s1-06",
+      "year": 2017,
+      "slot": 1,
+      "title": "Chessboard",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "In a square layout of size 5m × 5m, 25 equal sized square platforms of different heights are built. The\nheights (in metres) of individual platforms are as shown below:\nIndividuals (all of same height) are seated on these platforms. We say an individual A can reach an\nindividual B if all the three following conditions are met:\n(i) A and B are In the same row or column\n(ii) A is at a lower height than B\n(iii) If there is/are any individual(s) between A and B, such individual(s) must be at a height tower\nthan that of A.\nThus in the table given above, consider the Individual seated at height 8 on 3rd row and 2nd column.\nHe can be reached by four individuals. He can be reached by the individual on his left at height 7, by\nthe two individuals on his right at heights of 4 and 6 and by the individual above at height 5.\nRows in the layout are numbered from top to bottom and columns are numbered from left to right.",
+      "structured_data": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "6",
+              "1",
+              "2",
+              "4",
+              "3"
+            ],
+            [
+              "9",
+              "5",
+              "3",
+              "2",
+              "8"
+            ],
+            [
+              "7",
+              "8",
+              "4",
+              "6",
+              "5"
+            ],
+            [
+              "3",
+              "9",
+              "5",
+              "1",
+              "2"
+            ],
+            [
+              "1",
+              "7",
+              "6",
+              "3",
+              "9"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-1-set-06.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "How many individuals in this layout can be reached by just one individual?",
+          "options": [
+            {
+              "label": "A",
+              "text": "3"
+            },
+            {
+              "label": "B",
+              "text": "5"
+            },
+            {
+              "label": "C",
+              "text": "7"
+            },
+            {
+              "label": "D",
+              "text": "8"
+            }
+          ],
+          "correct_answer": "7",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "Which of the following is true for any individual at a platform of height 1m in this layout?",
+          "options": [
+            {
+              "label": "A",
+              "text": "They can be reached by all the individuals in their own row and column."
+            },
+            {
+              "label": "B",
+              "text": "They can be reached by at least 4 individuals."
+            },
+            {
+              "label": "C",
+              "text": "They can be reached by at least one individual."
+            },
+            {
+              "label": "D",
+              "text": "They cannot be reached by anyone."
+            }
+          ],
+          "correct_answer": "Theycannotbereachedbyanyone.",
+          "correct_option": "D",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "We can find two individuals who cannot be reached by anyone in",
+          "options": [
+            {
+              "label": "A",
+              "text": "the last row"
+            },
+            {
+              "label": "B",
+              "text": "the fourth row"
+            },
+            {
+              "label": "C",
+              "text": "the fourth column"
+            },
+            {
+              "label": "D",
+              "text": "the middle column"
+            }
+          ],
+          "correct_answer": "thefourthcolumn",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "Which of the following statements is true about this layout?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Each row has an individual who can be reached by 5 or more individuals"
+            },
+            {
+              "label": "B",
+              "text": "Each row has an individual who cannot be reached by anyone"
+            },
+            {
+              "label": "C",
+              "text": "Each row has at least two individuals who can be reached by an equal number of individuals"
+            },
+            {
+              "label": "D",
+              "text": "All individuals at the height of 9 m can be reached by at least 5 individuals"
+            }
+          ],
+          "correct_answer": "Eachrowhasatleasttwoindividualswhocan bereachedbyanequal number of\nindividuals",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-1%29.pdf",
+        "page_references": [
+          13
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 8
+      }
+    },
+    {
+      "set_id": "cat-2017-s1-07",
+      "year": 2017,
+      "slot": 1,
+      "title": "Airlines Company",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "A new airlines company is planning to start operations in a country. The company has identified ten\ndifferent cities which they plan to connect through their network to start with. The flight duration\nbetween any pair of cities will be less than one hour. To start operations, the company has to decide\non a daily schedule.\nThe underlying principle that they are working on is the following:\nAny person staying in any of these 10 cities should be able to make a trip to any other city in the\nmorning and should be able to return by the evening of the same day.",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-1-set-07.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "If the underlying principle is to be satisfied in such a way that the journey between any two\ncities can be performed using only direct (non-stop) flights, then the minimum number of direct\nflights to be scheduled is:",
+          "options": [
+            {
+              "label": "A",
+              "text": "45"
+            },
+            {
+              "label": "B",
+              "text": "90"
+            },
+            {
+              "label": "C",
+              "text": "180"
+            },
+            {
+              "label": "D",
+              "text": "135"
+            }
+          ],
+          "correct_answer": "180",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "Suppose three of the ten cities are to be developed as hubs. A hub is a city which is connected\nwith every other city by direct flights each way, both in the morning as well as in the evening.\nThe only direct flights which will be scheduled are originating and/or terminating in one of the\nhubs. Then the minimum number of direct flights that need to be scheduled so that the\nunderlying principle of the airline to serve all the ten cities is met without visiting more than one\nhub during one trip is:",
+          "options": [
+            {
+              "label": "A",
+              "text": "54"
+            },
+            {
+              "label": "B",
+              "text": "120"
+            },
+            {
+              "label": "C",
+              "text": "96"
+            },
+            {
+              "label": "D",
+              "text": "60"
+            }
+          ],
+          "correct_answer": "96",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "Suppose the 10 cities are divided into 4 distinct groups G1, G2, G3, G4 having 3, 3, 2 and 2\ncities respectively and that G1 consists of cities named A, B and C. Further, suppose that direct\nflights are allowed only between two cities satisfying one of the following:\n1. Both cities are in G1\n2. Between A and any city in G2\n3. Between B and any city in G3\n4. Between C and any city in G4\nThen the minimum number of direct flights that satisfies the underlying principle of the airline\nis: (TITA)",
+          "options": [],
+          "correct_answer": "40flights",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "Suppose the 10 cities are divided into 4 distinct groups G1, G2, G3, G4 having 3, 3, 2 and 2\ncities respectively and that G1 consists of cities named A, B and C. Further, suppose that direct\nflights are allowed only between two cities satisfying one of the following:\n1. Both cities are in G1\n2. Between A and any city in G2\n3. Between B and any city in G3\n4. Between C and any city in G4\nHowever, due to operational difficulties at A, it was later decided that the only flights that would\noperate at A would be those to and from B. Cities in G2 would have to be assigned to G3 or to\nG4.\nWhat would be the maximum reduction in the number of direct flights as compared to the\nsituation before the operational difficulties arose? (TITA)",
+          "options": [],
+          "correct_answer": "4flights",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-1%29.pdf",
+        "page_references": [
+          3,
+          4
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 9
+      }
+    },
+    {
+      "set_id": "cat-2017-s1-08",
+      "year": 2017,
+      "slot": 1,
+      "title": "Cars Travel Route",
+      "section": "DI",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "Four cars need to travel from Akala (A) to Bakala (B). Two routes are available, one via Mamur (M) and\nthe other via Nanur (N). The roads from A to M, and from N to B, are both short and narrow. In each\ncase, one car takes 6 minutes to cover the distance, and each additional car increases the travel time\nper car by 3 minutes because of congestion. (For example, if only two cars drive from A to M, each car\ntakes 9 minutes.) On the road from A to N, one car takes 20 minutes, and each additional car increases\nthe travel time per car by 1 minute. On the road from M to B, one car takes 20 minutes, and each\nadditional car increases the travel time per car by 0.9 minute.\nThe police department orders each car to take a particular route in such a manner that it is not\npossible for any car to reduce its travel time by not following the order, while the other cars are\nfollowing the order.",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-1-set-08.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "How many cars would be asked to take the route A-N-B, that is Akala-Nanur-Bakala route, by\nthe police department? (TITA)",
+          "options": [],
+          "correct_answer": "2",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "If all the cars follow the police order, what is the difference in travel time (in minutes)\nbetween a car which takes the route A-N-B and a car that takes the route A-M-B?",
+          "options": [
+            {
+              "label": "A",
+              "text": "1"
+            },
+            {
+              "label": "B",
+              "text": "0.1"
+            },
+            {
+              "label": "C",
+              "text": "0.2"
+            },
+            {
+              "label": "D",
+              "text": "0.9"
+            }
+          ],
+          "correct_answer": "0.1",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "A new one-way road is built from M to N. Each car now has three possible routes to travel\nfrom A to B: A-M-B, A-N-B and A-M-N-B. On the road from M to N, one car takes 7 minutes and\neach additional car increases the travel time per car by 1 minute. Assume that any car taking the\nA-M-N-B route travels the A-M portion at the same time as other cars taking the A-M-B route,\nand the N-B portion at the same time as other cars taking the A-N-B route.\nHow many cars would the police department order to take the A-M-N-B route so that it is not\npossible for any car to reduce its travel time by not following the order while the other cars\nfollow the order? (Assume that the police department would never order all the cars to take the\nsame route.)\n(TITA)",
+          "options": [],
+          "correct_answer": "2",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "A new one-way road is built from M to N. Each car now has three possible routes to travel\nfrom A to B: A-M-B, A-N-B and A-M-N-B. On the road from M to N, one car takes 7 minutes and\neach additional car increases the travel time per car by 1 minute. Assume that any car taking the\nA-M-N-B route travels the A-M portion at the same time as other cars taking the A-M-B route,\nand the N-B portion at the same time as other cars taking the A-N-B route.\nIf all the cars follow the police order, what is the minimum travel time (in minutes) from A to B?\n(Assume that the police department would never order all the cars to take the same route.)",
+          "options": [
+            {
+              "label": "A",
+              "text": "26"
+            },
+            {
+              "label": "B",
+              "text": "32"
+            },
+            {
+              "label": "C",
+              "text": "29.9"
+            },
+            {
+              "label": "D",
+              "text": "30"
+            }
+          ],
+          "correct_answer": "32",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-1%29.pdf",
+        "page_references": [
+          4,
+          5
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 10
+      }
+    },
+    {
+      "set_id": "cat-2017-s2-01",
+      "year": 2017,
+      "slot": 2,
+      "title": "Funky Pizzeria",
+      "section": "DI",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "Funky Pizzeria was required to supply Pizzas to three different parties. The total number of Pizzas it\nhad to deliver was 800. 70% of which was to be delivered to Party 3 and the rest equally divided\nbetween Party 1 and Party 2.\nPizzas could be of Thin Crust (T) or Deep Dish (D) variety and come in either Normal Cheese (NC) or\nExtra Cheese (EC) versions. Hence, there are 4 types of Pizzas: T – NC, T – EC, D-NC, D-EC. Partial\ninformation about proportions of T and NC pizzas ordered by the three parties are given below.",
+      "structured_data": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "",
+              "Thin Crust(T)",
+              "Normal Cheese(NC)"
+            ],
+            [
+              "Party 1",
+              "0.6",
+              ""
+            ],
+            [
+              "Party 2",
+              "0.55",
+              "0.3"
+            ],
+            [
+              "Party 3",
+              "",
+              "0.65"
+            ],
+            [
+              "Total",
+              "0.375",
+              "0.52"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-2-set-01.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "How many Thin Crust pizzas were to be delivered to Party 3?",
+          "options": [
+            {
+              "label": "A",
+              "text": "398"
+            },
+            {
+              "label": "B",
+              "text": "162"
+            },
+            {
+              "label": "C",
+              "text": "196"
+            },
+            {
+              "label": "D",
+              "text": "364"
+            }
+          ],
+          "correct_answer": "162",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "How many Normal Cheese pizzas were required to be delivered to Party 1?",
+          "options": [
+            {
+              "label": "A",
+              "text": "104"
+            },
+            {
+              "label": "B",
+              "text": "84"
+            },
+            {
+              "label": "C",
+              "text": "16"
+            },
+            {
+              "label": "D",
+              "text": "196"
+            }
+          ],
+          "correct_answer": "16",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "For Party 2, if 50% of the Normal Cheese pizzas were of Thin Crust variety, what was the\ndifference between the numbers of TEC and D-EC pizzas to be delivered to Party 2?",
+          "options": [
+            {
+              "label": "A",
+              "text": "18"
+            },
+            {
+              "label": "B",
+              "text": "12"
+            },
+            {
+              "label": "C",
+              "text": "30"
+            },
+            {
+              "label": "D",
+              "text": "24"
+            }
+          ],
+          "correct_answer": "12",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "Suppose that a T-NC pizza cost as much as a D-NC pizza, but 3/5th of the price of a D-EC pizza.\nA D-EC pizza costs Rs. 50 more than a T-EC pizza, and the latter costs Rs. 500. If 25% of the\nNormal Cheese pizzas delivered to Party 1 were of Deep Dish variety, what was the total bill for\nParty 1?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Rs. 59480"
+            },
+            {
+              "label": "B",
+              "text": "Rs. 59840"
+            },
+            {
+              "label": "C",
+              "text": "Rs. 42520"
+            },
+            {
+              "label": "D",
+              "text": "Rs. 45240"
+            }
+          ],
+          "correct_answer": "Rs.59480",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-2%29.pdf",
+        "page_references": [
+          10,
+          11
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 2
+      }
+    },
+    {
+      "set_id": "cat-2017-s2-02",
+      "year": 2017,
+      "slot": 2,
+      "title": "Electives",
+      "section": "DI",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "There were seven elective courses – E1 to E7 - running in a specific term in a college. Each of the 300\nstudents enrolled had chosen just one elective from among these seven. However, before the start of\nthe term, E7 was withdrawn as the instructor concerned had left the college. The students who had\nopted for E7 were allowed to join any of the remaining electives. Also, the students who had chosen\nother electives were given one chance to change their choice. The table below captures the\nmovement of the students from one elective to another during this process. Movement from one\nelective to the same elective simply means no movement. Some numbers in the table got accidentally\nerased; however,it is known that these were either 0 or 1.\nFurther, the following are known:\n1. Before the change process there were 6 more students in E1 than in E4, but after the reshuffle, the\nnumber of students in E4 was 3 more than that in E1.\n2. The number of students in E2 increased by 30 after the change process.\n3. Before the change process, E4 had 2 more students than E6, while E2 had 10 more students than\nE3.",
+      "structured_data": [
+        {
+          "type": "table",
+          "rows": [
+            [
+              "",
+              "",
+              "To Elective",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "E1",
+              "E2",
+              "E3",
+              "E4",
+              "E5",
+              "E6"
+            ],
+            [
+              "e\nv\nit\nc\ne\nlE\nm\no\nr\nF",
+              "E1",
+              "9",
+              "5",
+              "10",
+              "1",
+              "4",
+              "2"
+            ],
+            [
+              "",
+              "E2",
+              "",
+              "34",
+              "8",
+              "",
+              "2",
+              "2"
+            ],
+            [
+              "",
+              "E3",
+              "2",
+              "6",
+              "25",
+              "",
+              "",
+              "2"
+            ],
+            [
+              "",
+              "E4",
+              "",
+              "3",
+              "2",
+              "14",
+              "",
+              "4"
+            ],
+            [
+              "",
+              "E5",
+              "",
+              "5",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "E6",
+              "",
+              "7",
+              "3",
+              "",
+              "2",
+              "9"
+            ],
+            [
+              "",
+              "E7",
+              "4",
+              "16",
+              "30",
+              "5",
+              "5",
+              "41"
+            ]
+          ]
+        }
+      ],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-2-set-02.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "How many elective courses among E1 to E6 had a decrease in their enrolments after the\nchange process?",
+          "options": [
+            {
+              "label": "A",
+              "text": "4"
+            },
+            {
+              "label": "B",
+              "text": "1"
+            },
+            {
+              "label": "C",
+              "text": "2"
+            },
+            {
+              "label": "D",
+              "text": "3"
+            }
+          ],
+          "correct_answer": "2",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "After the change process, which of the following is the correct sequence of number of\nstudents in the six electives E1 to E6?",
+          "options": [
+            {
+              "label": "A",
+              "text": "19, 76, 79, 21, 45, 60"
+            },
+            {
+              "label": "B",
+              "text": "19, 76, 78, 22, 45, 60"
+            },
+            {
+              "label": "C",
+              "text": "18, 76, 79, 23, 43, 61"
+            },
+            {
+              "label": "D",
+              "text": "18, 76, 79, 21, 45, 61"
+            }
+          ],
+          "correct_answer": "18,76,79,21,45,61",
+          "correct_option": "D",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "After the change process, which course among E1 to E6 had the largest change in its\nenrolment as a percentage of its original enrolment?",
+          "options": [
+            {
+              "label": "A",
+              "text": "E1"
+            },
+            {
+              "label": "B",
+              "text": "E2"
+            },
+            {
+              "label": "C",
+              "text": "E3"
+            },
+            {
+              "label": "D",
+              "text": "E6"
+            }
+          ],
+          "correct_answer": "E6",
+          "correct_option": "D",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "Later, the college imposed a condition that if after the change of electives, the enrolment in\nany elective (other than E7) dropped to less than 20 students, all the students who had left that\ncourse will be required to re-enrol for that elective.\nWhich of the following is a correct sequence of electives in decreasing order of their final\nenrolments?",
+          "options": [
+            {
+              "label": "A",
+              "text": "E2, E3, E6, E5, E1, E4"
+            },
+            {
+              "label": "B",
+              "text": "E3, E2, E6, E5, E4, E1"
+            },
+            {
+              "label": "C",
+              "text": "E2, E5, E3, E1, E4, E6"
+            },
+            {
+              "label": "D",
+              "text": "E2, E3, E5, E6, E1, E3"
+            }
+          ],
+          "correct_answer": "E2,E3,E6,E5,E1,E4",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-2%29.pdf",
+        "page_references": [
+          9,
+          10
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 3
+      }
+    },
+    {
+      "set_id": "cat-2017-s2-03",
+      "year": 2017,
+      "slot": 2,
+      "title": "Assets",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "An old woman had the following assets:\n(a) Rs. 70 lakh in bank deposits\n(b) 1 house worth Rs. 50 lakh\n(c) 3 flats, each worth Rs. 30 lakh\n(d) Certain number of gold coins , each worth Rs. 1 lakh\nShe wanted to distribute her assets among her three children; Neeta, Seeta and Geeta. The house, any\nof the flats or any of the coins were not to be split. That is, the house went entirely to one child; a flat\nwent to one child and similarly, a gold coin went to one child.\nAmong the three, Neeta received the least amount in bank deposits, while Geeta received the highest.\nThe value of the assets was distributed equally among the children, as were the gold coins.",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-2-set-03.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "How much did Seeta receive in bank deposits (in lakhs of rupees)?",
+          "options": [
+            {
+              "label": "A",
+              "text": "30"
+            },
+            {
+              "label": "B",
+              "text": "40"
+            },
+            {
+              "label": "C",
+              "text": "20"
+            },
+            {
+              "label": "D",
+              "text": "10"
+            }
+          ],
+          "correct_answer": "20",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "How many flats did Neeta receive? (TITA)",
+          "options": [],
+          "correct_answer": "2flats",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "The value of the assets distributed among Neeta, Seeta and Geeta was in the ratio of 1:2:3,\nwhile the gold coins were distributed among them in the ratio of 2:3:4. One child got all three\nflats and she did not get the house. One child, other than Geeta, got Rs. 30 lakh in bank\ndeposits.\nHow many gold coins did the old woman have?",
+          "options": [
+            {
+              "label": "A",
+              "text": "72"
+            },
+            {
+              "label": "B",
+              "text": "90"
+            },
+            {
+              "label": "C",
+              "text": "180"
+            },
+            {
+              "label": "D",
+              "text": "216"
+            }
+          ],
+          "correct_answer": "90",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "The value of the assets distributed among Neeta, Seeta and Geeta was in the ratio of 1:2:3,\nwhile the gold coins were distributed among them in the ratio of 2:3:4. One child got all three\nflats and she did not get the house. One child, other than Geeta, got Rs. 30 lakh in bank\ndeposits.\nHow much did Seeta get in bank deposits (in lakhs of rupees)? (TITA)",
+          "options": [],
+          "correct_answer": "20Lakh",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-2%29.pdf",
+        "page_references": [
+          3,
+          4
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 4
+      }
+    },
+    {
+      "set_id": "cat-2017-s2-04",
+      "year": 2017,
+      "slot": 2,
+      "title": "Dorms",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "At a management school, the oldest 10 dorms, numbered 1 to 10, need to be repaired urgently, The\ndiagram represents the estimated repair costs (in Rs. Crores) for the 10 dorms. For any dorm, the\nestimated repair cost (in Rs. Crores) is an integer. Repairs with estimated cost Rs. 1 or 2 Crores are\nconsidered light repairs, repairs with estimated cost Rs. 3 or 4 are considered moderate repairs and\nrepairs with estimated cost Rs. 5 or 6 Crores are considered extensive repairs.\nFurther, the following are known:\n1. Odd-numbered dorms do not need light repair; even-numbered dorms do not need moderate\nrepair and dorms, whose numbers are divisible by 3, do not need extensive repair .\n2. Dorms 4 to 9 all need different repair costs, with Dorm 7 needing the maximum and Dorm 8\nneeding the minimum",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-2-set-04.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "Which of the following is NOT necessarily true?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Dorm 1 needs a moderate repair"
+            },
+            {
+              "label": "B",
+              "text": "Dorm 5 repair will cost no more than Rs. 4 Crores"
+            },
+            {
+              "label": "C",
+              "text": "Dorm 7 needs an extensive repair"
+            },
+            {
+              "label": "D",
+              "text": "Dorm 10 repair will cost no more than Rs. 4 Crores"
+            }
+          ],
+          "correct_answer": "Dorm10repair will costno morethanRs.4Crores",
+          "correct_option": "D",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "What is the total cost of repairing the odd-numbered dorms (in Rs. Crores)? (TITA)",
+          "options": [],
+          "correct_answer": "19crore",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "Suppose further that:\n1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for\nrepair .\n2. Only one of Dorms 1 to 5 is a women's dorm.\nWhat is the cost for repairing Dorm 9 (in Rs. Crores)? (TITA)",
+          "options": [],
+          "correct_answer": "3crore",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "Suppose further that:\n1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for\nrepair .\n2. Only one of Dorms 1 to 5 is a women's dorm.\nWhich of the following is a women's dorm?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Dorm 2"
+            },
+            {
+              "label": "B",
+              "text": "Dorm 5"
+            },
+            {
+              "label": "C",
+              "text": "Dorm 8"
+            },
+            {
+              "label": "D",
+              "text": "Dorm 10"
+            }
+          ],
+          "correct_answer": "Dorm10",
+          "correct_option": "D",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-2%29.pdf",
+        "page_references": [
+          6
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 5
+      }
+    },
+    {
+      "set_id": "cat-2017-s2-05",
+      "year": 2017,
+      "slot": 2,
+      "title": "Tea Tasting",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "A tea taster was assigned to rate teas from six different locations - Munnar, Wayanad, Ooty,\nDarjeeling, Assam and Himachal. These teas were placed in six cups, numbered 1 to 6, not necessarily\nin the same order. The tea taster was asked to rate these teas on the strength of their flavour on a\nscale of 1 to 10. He gave a unique integer rating to each tea. Some other information is given below:\n1. Cup 6 contained tea from Himachal.\n2. Tea from Ooty got the highest rating, but it was not in Cup 3.\n3. The rating of tea in Cup 3 was double the rating of the tea in Cup 5.\n4. Only two cups got ratings in even numbers.\n5. Cup 2 got the minimum rating and this rating was an even number.\n6. Tea in Cup 3 got a higher rating than that in Cup 1.\n7. The rating of tea from Wayanad was more than the rating of tea from Munnar, but less than that\nfrom Assam.",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-2-set-05.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "What was the second highest rating given? (TITA)",
+          "options": [],
+          "correct_answer": "7",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "What was the number of the cup that contained tea from Ooty? (TITA)",
+          "options": [],
+          "correct_answer": "4",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "If the tea from Munnar did not get the minimum rating, what was the rating of the tea from\nWayanad?",
+          "options": [
+            {
+              "label": "A",
+              "text": "3"
+            },
+            {
+              "label": "B",
+              "text": "5"
+            },
+            {
+              "label": "C",
+              "text": "1"
+            },
+            {
+              "label": "D",
+              "text": "6"
+            }
+          ],
+          "correct_answer": "5",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "If the cup containg teas from Wayanad and Ooty had consecutive numbers, which of the\nfollowing may be true ?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Cup 5 contains tea from Assam"
+            },
+            {
+              "label": "B",
+              "text": "Cup 1 contains tea from Darjeeling"
+            },
+            {
+              "label": "C",
+              "text": "Tea from Wayanad has got a rating of 6"
+            },
+            {
+              "label": "D",
+              "text": "Tea from Darjeeling got the minimum rating"
+            }
+          ],
+          "correct_answer": "Cup1containsteafromDarjeeling",
+          "correct_option": "B",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-2%29.pdf",
+        "page_references": [
+          13
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 7
+      }
+    },
+    {
+      "set_id": "cat-2017-s2-06",
+      "year": 2017,
+      "slot": 2,
+      "title": "Chessboard",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "In an 8 X 8 chessboard a queen placed anywhere can attack another piece if the piece is present in the\nsame row, or in the same column or in any diagonal position in any possible 4 directions, provided\nthere is no other piece in between in the path\nfrom the queen to that piece.\nThe columns are labelled a to h (left to right) and the rows are numbered 1 to 8 (bottom to top). The\nposition of a piece is given by the combination of column and row labels. For example, position c5\nmeans that the piece is in cth column and 5th row.",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-2-set-06.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "If the queen is at c5, and the other pieces at positions c2, gl, g3, g5 and a3, how many are\nunder attack by the queen? There are no other pieces on the board.",
+          "options": [
+            {
+              "label": "A",
+              "text": "2"
+            },
+            {
+              "label": "B",
+              "text": "3"
+            },
+            {
+              "label": "C",
+              "text": "4"
+            },
+            {
+              "label": "D",
+              "text": "5"
+            }
+          ],
+          "correct_answer": "4",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "If the other pieces are only at positions al, a3, b4, d7, h7 and h8, then which of the following\npositions of the queen results in the maximum number of pieces being under attack?",
+          "options": [
+            {
+              "label": "A",
+              "text": "f8"
+            },
+            {
+              "label": "B",
+              "text": "a7"
+            },
+            {
+              "label": "C",
+              "text": "c1"
+            },
+            {
+              "label": "D",
+              "text": "d3"
+            }
+          ],
+          "correct_answer": "d3",
+          "correct_option": "D",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "If the other pieces are only at positions al, a3, b4, d7, h7 and h8, then from how many\npositions the queen cannot attack any of the pieces?",
+          "options": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "3"
+            },
+            {
+              "label": "C",
+              "text": "4"
+            },
+            {
+              "label": "D",
+              "text": "6"
+            }
+          ],
+          "correct_answer": "4",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "Suppose the queen is the only piece on the board and it is at position d5. In how many\npositions can another piece be placed on the board such that it is safe from attack from the\nqueen?",
+          "options": [
+            {
+              "label": "A",
+              "text": "32"
+            },
+            {
+              "label": "B",
+              "text": "35"
+            },
+            {
+              "label": "C",
+              "text": "36"
+            },
+            {
+              "label": "D",
+              "text": "37"
+            }
+          ],
+          "correct_answer": "36",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-2%29.pdf",
+        "page_references": [
+          4,
+          5
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 8
+      }
+    },
+    {
+      "set_id": "cat-2017-s2-07",
+      "year": 2017,
+      "slot": 2,
+      "title": "Eight Friends",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "Eight friends: Ajit, Byomkesh, Gargi, Jayanta, Kikira, Manik, Prodosh and Tapesh are going to Delhi\nfrom Kolkata by a flight operated by Cheap Air. In the flight, sitting is arranged in 30 rows, numbered 1\nto 30, each consisting of 6 seats, marked by letters A to F from left to right, respectively. Seats A to C\nare to the left of the aisle (the passage running from the front of the aircraft to the back), and seats D\nto F are to the right of the aisle. Seats A and F are by the windows and referred to as Window seats, C\nand D are by the aisle and are referred to as Aisle seats while B and E are referred to as Middle seats.\nSeats marked by consecutive letters are called consecutive seats (or seats next to each other). A seat\nnumber is a combination of the row number, followed by the letter indicating the position in the row;\ne.g., 1A is the left window seat in the first row, while 12E is the right middle seat in the 12th row.\nCheap Air charges Rs. 1000 extra for any seats in Rows 1, 12 and 13 as those have extra legroom. For\nRows 2-10, it charges Rs. 300 extra for Window seats and Rs. 500 extra for Aisle seats. For Rows 11\nand 14 to 20, it charges Rs. 200 extra for Window seats and Rs. 400 extra for Aisle seats. All other\nseats are available at no extra charge.\nThe following are known:\n1. The eight friends were seated in six different rows.\n2. They occupied 3 Window seats, 4 Aisle seats and 1 Middle seat.\n3. Seven of them had to pay extra amounts, totaling to Rs. 4600, for their choices of seat. One of\nthem did not pay any additional amount for his/her choice of seat.\n4. Jayanta, Ajit and Byomkesh were sitting in seats marked by the same letter, in consecutive rows in\nincreasing order of row numbers; but all of them paid different amounts for their choices of seat. One\nof these amounts may be zero.\n5. Gargi was sitting next to Kikira, and Manik was sitting next to Jayanta.\n6. Prodosh and Tapesh were sitting in seats marked by the same letter, in consecutive rows in\nincreasing order of row numbers; but they paid different amounts for their choices of seat. One of\nthese amounts may be zero.",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-2-set-07.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "In which row was Manik sitting?",
+          "options": [
+            {
+              "label": "A",
+              "text": "10"
+            },
+            {
+              "label": "B",
+              "text": "11"
+            },
+            {
+              "label": "C",
+              "text": "12"
+            },
+            {
+              "label": "D",
+              "text": "13"
+            }
+          ],
+          "correct_answer": "10",
+          "correct_option": "A",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "How much extra did Jayanta pay for his choice of seat?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Rs. 300"
+            },
+            {
+              "label": "B",
+              "text": "Rs. 400"
+            },
+            {
+              "label": "C",
+              "text": "Rs. 500"
+            },
+            {
+              "label": "D",
+              "text": "Rs. 1000"
+            }
+          ],
+          "correct_answer": "Rs500",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "How much extra did Gargi pay for her choice of seat?",
+          "options": [
+            {
+              "label": "A",
+              "text": "0"
+            },
+            {
+              "label": "B",
+              "text": "Rs. 300"
+            },
+            {
+              "label": "C",
+              "text": "Rs. 500"
+            },
+            {
+              "label": "D",
+              "text": "Rs. 1000"
+            }
+          ],
+          "correct_answer": "Rs1000",
+          "correct_option": "D",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "Who among the following did not pay any extra amount for his/her choice of seat?",
+          "options": [
+            {
+              "label": "A",
+              "text": "Kikira"
+            },
+            {
+              "label": "B",
+              "text": "Manik"
+            },
+            {
+              "label": "C",
+              "text": "Gargi"
+            },
+            {
+              "label": "D",
+              "text": "Tapesh"
+            }
+          ],
+          "correct_answer": "Tapesh",
+          "correct_option": "D",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-2%29.pdf",
+        "page_references": [
+          7,
+          8
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 9
+      }
+    },
+    {
+      "set_id": "cat-2017-s2-08",
+      "year": 2017,
+      "slot": 2,
+      "title": "Security Scan",
+      "section": "LR",
+      "difficulty": null,
+      "difficulty_basis": "Not stated in the public source.",
+      "set_text": "A high security research lab requires the researchers to set a pass key sequence based on the scan of\nthe five fingers of their left hands. When an employee first joins the lab, her fingers are scanned in an\norder of her choice, and then when she wants to re-enter the facility, she has to scan the five fingers in\nthe same sequence.\nThe lab authorities are considering some relaxations of the scan order requirements, since it is\nobserved that some employees often get locked-out because they forget the sequence. The lab has\ndecided to allow a variation in the sequence of scans of the five fingers so that at most two scans (out\nof five) are out of place. For example, if the original sequence is Thumb (T), index finger (I), middle\nfinger (M), ring finger (R) and little finger (L) then TLMRI is also allowed, but TMRLI is not.",
+      "structured_data": [],
+      "figures": [
+        {
+          "type": "source_page_image",
+          "path": "assets/cat-2017-slot-2-set-08.png",
+          "description": "Rendered set page preserving diagrams and layout not captured reliably as text."
+        }
+      ],
+      "questions": [
+        {
+          "number": 1,
+          "text": "How many different sequences of scans are allowed for any given person's original scan?\n(TITA)",
+          "options": [],
+          "correct_answer": "11Outcomes",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 2,
+          "text": "How many different sequences are allowed for any given person's original scan?",
+          "options": [
+            {
+              "label": "A",
+              "text": "7"
+            },
+            {
+              "label": "B",
+              "text": "5"
+            },
+            {
+              "label": "C",
+              "text": "8"
+            },
+            {
+              "label": "D",
+              "text": "13"
+            }
+          ],
+          "correct_answer": "8",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 3,
+          "text": "How many different sequences of scans are allowed for any given person's original scan?\n(TITA)",
+          "options": [],
+          "correct_answer": "15Outcomes",
+          "correct_option": null,
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        },
+        {
+          "number": 4,
+          "text": "How many different sequences of scans are allowed if the original scan sequence is LRLTIM?",
+          "options": [
+            {
+              "label": "A",
+              "text": "8"
+            },
+            {
+              "label": "B",
+              "text": "11"
+            },
+            {
+              "label": "C",
+              "text": "13"
+            },
+            {
+              "label": "D",
+              "text": "14"
+            }
+          ],
+          "correct_answer": "13",
+          "correct_option": "C",
+          "solution": {
+            "status": "answer_key_only",
+            "explanation": "The public source provides the keyed answer but no written derivation."
+          }
+        }
+      ],
+      "source": {
+        "publisher": "Careers360",
+        "pdf_url": "https://cache.careers360.mobi/media/uploads/froala_editor/files/CAT-2017-Question-Paper-DILR-%28Slot-2%29.pdf",
+        "page_references": [
+          12,
+          13
+        ],
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_page_reference": 10
+      }
+    }
+  ]
+}

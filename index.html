@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111827" />
+    <meta name="description" content="A focused CAT DILR practice interface with 16 sets from CAT 2017." />
+    <title>CAT DILR Mock</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to practice</a>
+    <header class="topbar">
+      <button class="brand" id="homeButton" type="button" aria-label="Return to set selection">
+        <span class="brand-mark">D</span>
+        <span><strong>CAT DILR</strong><small>Practice Room</small></span>
+      </button>
+      <div class="topbar-actions">
+        <button class="ghost-button" id="exportButton" type="button">Export progress</button>
+        <label class="ghost-button file-button" for="importInput">Import progress</label>
+        <input id="importInput" type="file" accept="application/json,.json" hidden />
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section id="loadingView" class="center-state" aria-live="polite">
+        <div class="loader"></div>
+        <p>Loading question bank…</p>
+      </section>
+
+      <section id="homeView" class="view" hidden>
+        <div class="hero">
+          <div>
+            <p class="eyebrow">CAT 2017 · 16 curated sets</p>
+            <h1>One focused DILR set at a time.</h1>
+            <p class="hero-copy">Choose a set, start the clock, submit when you are done, then review every answer.</p>
+          </div>
+          <div class="stats" aria-label="Progress summary">
+            <div><strong id="completedStat">0</strong><span>Completed</span></div>
+            <div><strong id="accuracyStat">—</strong><span>Avg. score</span></div>
+            <div><strong id="streakStat">0</strong><span>Day streak</span></div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><p class="eyebrow">Question bank</p><h2>Select a set</h2></div>
+          <div class="legend"><span><i class="dot completed"></i>Completed</span><span><i class="dot new"></i>Not attempted</span></div>
+        </div>
+        <div id="setGrid" class="set-grid"></div>
+        <aside class="privacy-note">Progress stays in this browser. Use export and import to move it between devices.</aside>
+      </section>
+
+      <section id="practiceView" class="practice-view" hidden>
+        <div class="exam-bar">
+          <div>
+            <button class="text-button" id="exitButton" type="button">← All sets</button>
+            <p id="setMeta" class="eyebrow"></p>
+            <h1 id="setTitle"></h1>
+          </div>
+          <div class="timer-block" aria-label="Elapsed time">
+            <span>TIME ELAPSED</span><strong id="timer">00:00</strong>
+          </div>
+        </div>
+
+        <div class="exam-layout">
+          <article class="case-panel">
+            <div class="panel-label">SET INFORMATION</div>
+            <div id="passage" class="passage"></div>
+            <div id="structuredData"></div>
+            <details class="source-figure">
+              <summary>View original source page</summary>
+              <img id="sourceImage" alt="Original CAT question paper page for this set" />
+            </details>
+          </article>
+
+          <section class="question-panel" aria-live="polite">
+            <div class="question-progress"><span id="questionCounter"></span><span id="answeredCounter"></span></div>
+            <h2 id="questionText"></h2>
+            <div id="answerArea"></div>
+            <div id="reviewFeedback" class="review-feedback" hidden></div>
+            <div class="question-actions">
+              <button class="secondary-button" id="previousButton" type="button">Previous</button>
+              <button class="secondary-button" id="clearButton" type="button">Clear response</button>
+              <button class="primary-button" id="nextButton" type="button">Save & next</button>
+            </div>
+          </section>
+
+          <aside class="navigator-panel">
+            <div class="panel-label">QUESTION PALETTE</div>
+            <div id="questionPalette" class="question-palette"></div>
+            <div class="palette-key"><span><i class="answered-key"></i>Answered</span><span><i class="current-key"></i>Current</span></div>
+            <button class="submit-button" id="submitButton" type="button">Submit set</button>
+          </aside>
+        </div>
+      </section>
+
+      <section id="resultView" class="view result-view" hidden>
+        <button class="text-button" id="resultsHomeButton" type="button">← All sets</button>
+        <div class="result-hero">
+          <p class="eyebrow">Attempt complete</p>
+          <h1 id="resultTitle"></h1>
+          <div class="score-ring"><strong id="scoreValue"></strong><span id="scoreTotal"></span></div>
+          <p id="resultSummary"></p>
+          <div class="result-metrics"><div><span>Time</span><strong id="resultTime"></strong></div><div><span>Correct</span><strong id="correctCount"></strong></div><div><span>Attempted</span><strong id="attemptedCount"></strong></div></div>
+          <button class="primary-button" id="reviewButton" type="button">Review answers</button>
+          <button class="secondary-button" id="retryButton" type="button">Try again</button>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="confirmDialog">
+      <form method="dialog">
+        <p class="eyebrow">Submit attempt?</p>
+        <h2>End this set now?</h2>
+        <p id="submitMessage"></p>
+        <div class="dialog-actions"><button value="cancel" class="secondary-button">Keep working</button><button value="confirm" class="primary-button">Submit set</button></div>
+      </form>
+    </dialog>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js" defer></script>
+  </body>
+</html>
