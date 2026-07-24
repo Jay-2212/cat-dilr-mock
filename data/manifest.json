@@ -190,7 +190,9 @@
   "validation": {
     "valid_json": true,
     "duplicate_set_ids": [],
+    "all_sets_have_context": true,
     "all_sets_have_four_questions": true,
-    "all_questions_have_answers": true
+    "all_questions_have_answers": true,
+    "all_referenced_figures_exist": true
   }
 }

@@ -83,13 +83,16 @@ function renderHome() {
   elements.setGrid.innerHTML = "";
   state.sets.forEach((set, index) => {
     const result = state.progress.sets[set.set_id];
+    const issues = getSetIssues(set);
     const card = document.createElement("button");
     card.type = "button";
-    card.className = `set-card${result ? " completed" : ""}`;
+    card.className = `set-card${result ? " completed" : ""}${issues.length ? " unavailable" : ""}`;
+    card.disabled = issues.length > 0;
+    if (issues.length) card.title = issues.join(" ");
     card.innerHTML = `
       <span class="set-number">SET ${String(index + 1).padStart(2, "0")}</span>
       <h3>${escapeHtml(set.title)}</h3>
-      <div class="set-tags"><span>${set.section} · Slot ${set.slot}</span>${result ? `<span class="set-result">${result.lastScore}/${result.totalQuestions}</span>` : "<span>4 questions</span>"}</div>`;
+      <div class="set-tags"><span>${set.section} · Slot ${set.slot}</span>${issues.length ? '<span class="set-warning">Context missing</span>' : result ? `<span class="set-result">${result.lastScore}/${result.totalQuestions}</span>` : "<span>4 questions</span>"}</div>`;
     card.addEventListener("click", () => startSet(set.set_id));
     elements.setGrid.appendChild(card);
   });
@@ -97,7 +100,13 @@ function renderHome() {
 
 function startSet(setId) {
   stopTimer();
-  state.activeSet = state.sets.find((set) => set.set_id === setId);
+  const selectedSet = state.sets.find((set) => set.set_id === setId);
+  const issues = getSetIssues(selectedSet);
+  if (issues.length) {
+    showToast(`Cannot start this set: ${issues.join(" ")}`);
+    return;
+  }
+  state.activeSet = selectedSet;
   state.answers = {};
   state.questionIndex = 0;
   state.elapsedSeconds = 0;
@@ -105,7 +114,7 @@ function startSet(setId) {
   state.lastResult = null;
   elements.setMeta.textContent = `CAT ${state.activeSet.year} · SLOT ${state.activeSet.slot} · ${state.activeSet.section}`;
   elements.setTitle.textContent = state.activeSet.title;
-  elements.passage.textContent = state.activeSet.passage || "";
+  renderPassage(state.activeSet.set_text);
   renderStructuredData(state.activeSet.structured_data || []);
   const figurePath = state.activeSet.figures?.[0]?.path;
   elements.sourceImage.src = figurePath || "";
@@ -117,6 +126,23 @@ function startSet(setId) {
     state.elapsedSeconds += 1;
     updateTimer();
   }, 1000);
+}
+
+function getSetIssues(set) {
+  if (!set) return ["Set data was not found."];
+  const issues = [];
+  if (typeof set.set_text !== "string" || set.set_text.trim().length < 40) issues.push("Required setup text is unavailable.");
+  if (!Array.isArray(set.questions) || set.questions.length === 0) issues.push("Questions are unavailable.");
+  return issues;
+}
+
+function renderPassage(text) {
+  elements.passage.innerHTML = "";
+  String(text).trim().split(/\n\s*\n/).filter(Boolean).forEach((paragraph) => {
+    const node = document.createElement("p");
+    node.textContent = paragraph.replace(/\s*\n\s*/g, " ");
+    elements.passage.appendChild(node);
+  });
 }
 
 function renderStructuredData(items) {

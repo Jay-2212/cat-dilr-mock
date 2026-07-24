@@ -35,9 +35,11 @@ Stable ordering follows the array order in `all-sets.json`, and progress is keye
 2. Give every set a unique, permanent `set_id`.
 3. Add referenced images under `assets/` and keep their relative paths intact.
 4. Update `data/manifest.json` totals and set metadata.
-5. Validate that every question has `number`, `text`, `correct_answer`, and either an `options` array or a TITA-compatible answer.
+5. Run `npm test`. Validation fails when setup/context text, questions, answers, or referenced figures are missing.
 
 No app code change is required for additional sets that follow the same schema.
+
+The browser also marks an invalid set as unavailable and blocks starting it if required setup text is missing, so a bad data update cannot silently produce an unsolvable practice set.
 
 ## Local preview
 

@@ -1,0 +1,9 @@
+{
+  "name": "cat-dilr-mock",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate:data": "node scripts/validate-data.mjs",
+    "test": "npm run validate:data && node --check app.js"
+  }
+}

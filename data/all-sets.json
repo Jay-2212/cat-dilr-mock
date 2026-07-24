@@ -9,45 +9,30 @@
       "section": "LR",
       "difficulty": null,
       "difficulty_basis": "Not stated in the public source.",
-      "set_text": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two\nemployees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10\nminutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of\nthese items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions\nof fries at a time, and take 5 minutes irrespective of the number of portions. The fryer does not need\nan employee to constantly attend to it, and we can ignore time taken by an employee to start and stop\nthe fryer; thus, an employee can be engaged in preparing other items while the frying is on. However,\nfries cannot be prepared in anticipation of future orders.\nHealthy Bites wishes to serve the orders as early as possible. The individual items in any orders are\nserved as and when ready; however, the order is considered to be completely served only when all\nthe items of that order are served.\nThe table below gives the orders of three clients and the times at which they placed their orders:",
+      "set_text": "Healthy Bites is a fast food joint serving three items: burgers, fries and ice cream. It has two employees, Anish and Bani, who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fries at a time, and take 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However, fries cannot be prepared in anticipation of future orders.\n\nHealthy Bites wishes to serve the orders as early as possible. The individual items in any orders are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served.\n\nThe table below gives the orders of three clients and the times at which they placed their orders:",
       "structured_data": [
         {
           "type": "table",
           "rows": [
             [
-              "ClientNo.",
+              "Client No.",
               "Time",
               "Order"
             ],
             [
               "1",
               "10:00",
-              "1 burger, 3 portions of fries, 1order of ice cream"
+              "1 burger, 3 portions of fries, 1 order of ice cream"
             ],
             [
               "2",
               "10:05",
-              "2 portions of fries,1 order of ice cream"
+              "2 portions of fries, 1 order of ice cream"
             ],
             [
               "3",
               "10:07",
-              "1 burger,1 portion of fries"
-            ]
-          ]
-        },
-        {
-          "type": "table",
-          "rows": [
-            [
-              "",
-              "7 Question Paper",
-              ""
-            ],
-            [
-              "",
-              "",
-              ""
+              "1 burger, 1 portion of fries"
             ]
           ]
         }
@@ -90,7 +75,7 @@
         },
         {
           "number": 2,
-          "text": "At what is the order placed by client 3 completely served?",
+          "text": "At what time is the order placed by client 3 completely served?",
           "options": [
             {
               "label": "A",
@@ -106,7 +91,7 @@
             },
             {
               "label": "D",
-              "text": "10:17\nSuppose the employees are allowed to process multiple orders at a time, but the preference\nwould be to finish orders of clients who placed their orders earlier."
+              "text": "10:17"
             }
           ],
           "correct_answer": "10:25",
@@ -118,7 +103,7 @@
         },
         {
           "number": 3,
-          "text": "At what time is the order placed by client 2 completely served?",
+          "text": "Suppose the employees are allowed to process multiple orders at a time, but the preference would be to finish orders of clients who placed their orders earlier. At what time is the order placed by client 2 completely served?",
           "options": [
             {
               "label": "A",
@@ -134,7 +119,7 @@
             },
             {
               "label": "D",
-              "text": "10:17\nSuppose the employees are allowed to process multiple orders at a time, but the preference\nwould be to finish orders of clients who placed their orders earlier."
+              "text": "10:17"
             }
           ],
           "correct_answer": "10:10",
@@ -146,7 +131,7 @@
         },
         {
           "number": 4,
-          "text": "Also assume that the fourth client came in only at 10:35. Between 10:00 and 10:30, for how\nmany minutes is exactly one of the employees idle?",
+          "text": "Suppose the employees are allowed to process multiple orders at a time, but the preference would be to finish orders of clients who placed their orders earlier. Also assume that the fourth client came in only at 10:35. Between 10:00 and 10:30, for how many minutes is exactly one of the employees idle?",
           "options": [
             {
               "label": "A",
