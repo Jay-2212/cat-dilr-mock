@@ -1,0 +1,659 @@
+{
+  "schema_version": "1.0",
+  "verification_sources": {
+    "2iim": {
+      "publisher": "2IIM",
+      "slot_1_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+      "slot_2_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+      "role": "Readable question paper, answer key, and linked video solution reference."
+    },
+    "time": {
+      "publisher": "T.I.M.E.",
+      "slot_1_url": "https://www.time4education.com/notifications/CAT2017_Slot-1-DILR.pdf",
+      "slot_2_url": "https://www.time4education.com/notifications/CAT2017_Slot-2-DILR.pdf",
+      "role": "Independent written solution and answer-key cross-check."
+    }
+  },
+  "sets": {
+    "cat-2017-s1-01": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "Client 1's burger is the slowest item in the order. One employee starts it at 10:00 and finishes it 10 minutes later.",
+            "The ice cream needs only 2 minutes, and the three portions of fries can run together in one 5-minute fryer batch while the employees handle other items.",
+            "All of the other items are ready before the burger, so the burger determines when the order is complete."
+          ],
+          "conclusion": "Client 1 is completely served at 10:10 (option B)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "Under the original rule, the orders are completed in arrival order. Client 1 occupies the first interval, 10:00–10:10.",
+            "Client 2 is then completed by 10:15, with the fryer batch being the limiting item.",
+            "Client 3's burger can start at 10:15 and needs 10 minutes; its fries finish no later than the burger."
+          ],
+          "conclusion": "Client 3 is completely served at 10:25 (option C)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "With overlapping orders allowed, one employee continues Client 1's burger from 10:00 to 10:10.",
+            "At 10:05 the other employee can start Client 2's fries and prepare the ice cream. The fryer completes the fries at 10:10.",
+            "Both components of Client 2's order are therefore ready by 10:10."
+          ],
+          "conclusion": "Client 2 is completely served at 10:10 (option A)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "From 10:00 to 10:02 both employees are busy on Client 1. From 10:02 to 10:05 one employee is idle, contributing 3 minutes.",
+            "The overlapping work keeps both employees occupied from 10:05 to 10:10.",
+            "From 10:10 to 10:17 one employee works on Client 3 while the other is idle, contributing another 7 minutes. After 10:17 both are idle, which does not count as exactly one idle employee."
+          ],
+          "conclusion": "Exactly one employee is idle for 3 + 7 = 10 minutes (option B)."
+        }
+      }
+    },
+    "cat-2017-s1-02": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "South has 200 villages with 50 sampled children each, so its sample size is 10,000.",
+            "The table accounts for 300 South children in private schools whose mothers dropped out. The complementary group contributes 3,400 private-school children.",
+            "Thus 3,700 of 10,000 South children study in private schools."
+          ],
+          "conclusion": "The required percentage is 3,700/10,000 = 37% (option A)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "West has 12,500 sampled children in total.",
+            "Completing the mother-education split from the regional and overall totals leaves 300 West children who were out of school and whose mothers completed primary education.",
+            "That cell directly answers the question."
+          ],
+          "conclusion": "The number is 300 (option A)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "The earlier out-of-school counts are NE 600, West 1,500, and South 300, for 2,400 total.",
+            "To make exactly 1,200 of them join government schools using the rates 25%, 50%, and 100%, the consistent assignment is NE 25%, West 50%, and South 100%.",
+            "West originally had 5,250 children in government schools. Half of its 1,500 out-of-school children adds 750."
+          ],
+          "conclusion": "West now has 5,250 + 750 = 6,000 children in government schools (option A)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "Among the 5,700 South children whose mothers dropped out, 5,100 were already in government schools and 300 were out of school.",
+            "The follow-up allocation sends all 300 formerly out-of-school South children to government schools.",
+            "The resulting government-school count for this group is 5,400."
+          ],
+          "conclusion": "5,400/5,700 × 100 = 94.7% (option A)."
+        }
+      }
+    },
+    "cat-2017-s1-03": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "Let a be the equal number above the 80th percentile in only P, only C, and only M, and let g be the number above the threshold in all three sections.",
+            "The 200-candidate total and the 150 candidates in exactly two sections give 3a + g = 50.",
+            "The 4:2:1 ratio of below-threshold section counts restricts a to 3 or 10. These only-P candidates are the top-overall candidates who need BIE's separate test."
+          ],
+          "conclusion": "The number can be 3 or 10 (option A)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "From 3a + g = 50, requiring g to be a multiple of 5 selects the feasible case a = 10 and g = 20.",
+            "The section-deficit ratio then fixes the exactly-P-and-M region at 40.",
+            "Candidates above the threshold in both P and M include that region and the all-three region."
+          ],
+          "conclusion": "The count is 40 + 20 = 60."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "The multiple-of-5 condition again gives the feasible all-three count g = 20.",
+            "The three exactly-two-section regions become 10, 40, and 100, totaling the stated 150.",
+            "AIE shortlists everyone in at least two sections, so all exactly-two and all-three candidates qualify."
+          ],
+          "conclusion": "The AET shortlist contains 10 + 40 + 100 + 20 = 170 candidates."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "The condition that more than 100 top-overall candidates clear P selects the case with 104 such candidates.",
+            "Of the 400 candidates who clear P overall, 400 - 104 = 296 are below the 90th percentile overall and therefore need BIE's separate test.",
+            "Within the top-overall group, the 3 candidates in only P also need the separate test because they are not eligible for AIE's AET."
+          ],
+          "conclusion": "The separate test has 296 + 3 = 299 candidates (option A)."
+        }
+      }
+    },
+    "cat-2017-s1-04": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "Amda and Calla have identical parameter scores and a total of 7.",
+            "Matching two identical countries against the frequency chart leaves only the score multisets {3,3,1} or {4,2,1}.",
+            "In either feasible case, the frequency chart places the score 1 in the freedom parameter."
+          ],
+          "conclusion": "Amda's F score is 1."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "Zooma totals 17 and must be one of the three happy countries.",
+            "A happy country must be uniquely highest in exactly one parameter. Combining that rule with the remaining frequencies forces Zooma's scores to be S = 6, F = 7, and C = 4.",
+            "The requested social-support coordinate is therefore fixed."
+          ],
+          "conclusion": "Zooma's S score is 6."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "After placing Zooma's 6, 7, and 4, the largest simultaneously feasible totals for Benga and Delma are 16 and 15.",
+            "Because Benga and Delma must tie, the larger total has to be reduced by at least one.",
+            "A tied total of 15 is feasible while 16 for both would exceed the available high-frequency scores."
+          ],
+          "conclusion": "Their maximum tied score is 15 (option B)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "Use the feasible happy-country allocations Zooma = 17, Benga = 16, and Delma = 15.",
+            "After these assignments, the remaining frequency slots allow one country to combine scores 5, 5, and 3 for a total of 13.",
+            "A second total of 13 would require another unavailable score of 5 in one of the constrained parameters."
+          ],
+          "conclusion": "At most one country can score 13 (option B)."
+        }
+      }
+    },
+    "cat-2017-s1-05": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "The monthly team compositions (SE, RE) are: M1 T1–T5 = (4,1),(3,1),(2,2),(1,3),(0,4); M2 = (1,3),(4,1),(2,2),(2,2),(1,3); M3 = (0,4),(1,3),(4,1),(3,1),(2,2); M4 = (0,4),(1,3),(2,2),(5,0),(2,2); M5 = (0,4),(0,4),(2,2),(4,0),(4,1).",
+            "T2 is unchanged only from month 3 to month 4.",
+            "T4 changes at every transition."
+          ],
+          "conclusion": "The pair is (1, 0) (option B)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "Move two SEs from the previous challenging team T2 to the new challenging team T3 and return one RE.",
+            "Apply the T1↔T5 and T2↔T4 exchanges. The month-3 compositions become T1 (0,4), T2 (1,3), T3 (4,1), T4 (3,1), and T5 (2,2).",
+            "Read the SE counts for T1 and T5 from that row."
+          ],
+          "conclusion": "The counts are (0, 2) (option A)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "A challenging team has five members sharing 200 points, so each member earns 40. A standard team has four members sharing 100 points, so each earns 25.",
+            "Across five months, a person's total must be 5×25 plus 15 for each challenging project worked.",
+            "The possible totals are 125, 140, 155, 170, 185, and 200."
+          ],
+          "conclusion": "150 cannot occur (option B)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "A score of 185 means four challenging projects and one standard project.",
+            "The team movements permit paths through T1-T2-T3-T4, T1-T2-T4-T5, and T2-T3-T4-T5 while covering four challenging assignments.",
+            "A path using only T1, T3, T4, and T5 cannot reach all four required challenging teams: moving from T1 toward T3 requires passing through T2 under the stated exchanges."
+          ],
+          "conclusion": "The T1, T3, T4, T5-only claim cannot be true (option D)."
+        }
+      }
+    },
+    "cat-2017-s1-06": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "For each platform, scan left, right, up, and down and count lower platforms that have no intervening height at or above the lower platform.",
+            "Applying the reach rule to the full 5×5 grid and tallying the incoming counts identifies seven platforms with exactly one possible reacher.",
+            "The count uses direction and blocking, not merely adjacent heights."
+          ],
+          "conclusion": "Seven individuals can be reached by exactly one individual (option C)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "For A to reach B, A must sit at a strictly lower height than B.",
+            "No platform is lower than a 1-metre platform.",
+            "Therefore the height condition fails for every possible person trying to reach someone at height 1."
+          ],
+          "conclusion": "A person at height 1 cannot be reached by anyone (option D)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "Checking the grid for zero incoming reach paths shows that most rows and columns have at most one unreachable person.",
+            "In the fourth column, the persons at heights 2 and 1 have no valid lower, unobstructed reacher.",
+            "No other listed row or column contains two such people."
+          ],
+          "conclusion": "The two unreachable individuals are in the fourth column (option C)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "Row 1 has no individual reachable by five or more people, so statement A fails.",
+            "Row 3 has no completely unreachable individual, so statement B fails; the 9-metre platform in column 1 has only four reachers, so statement D also fails.",
+            "A row-by-row incoming-count tally shows that every row contains at least two individuals with equal reach counts."
+          ],
+          "conclusion": "Only statement C is true (option C)."
+        }
+      }
+    },
+    "cat-2017-s1-07": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "For residents of either city in a pair to make a morning trip and return that evening, the pair needs both directions in both time periods.",
+            "That is four scheduled flights for each unordered pair of cities.",
+            "There are C(10,2) = 45 city pairs."
+          ],
+          "conclusion": "The minimum is 45 × 4 = 180 direct flights (option C)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "Each of the seven non-hub cities must connect both ways, morning and evening, to each of the three hubs: 7 × 3 × 4 = 84 flights.",
+            "The three hubs must also connect pairwise. Their C(3,2) = 3 pairs need 3 × 4 = 12 flights.",
+            "These links let every non-hub trip use at most one hub."
+          ],
+          "conclusion": "The minimum is 84 + 12 = 96 flights (option C)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "Connect A to the three G2 cities, B to the two G3 cities, and C to the two G4 cities. Those seven links require 7 × 4 = 28 flights.",
+            "A, B, and C must be mutually connected, adding C(3,2) × 4 = 12 flights.",
+            "All cross-group journeys can then pass through the corresponding G1 cities."
+          ],
+          "conclusion": "The minimum is 28 + 12 = 40 flights."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "Reassigning the former G2 cities to G3 or G4 does not by itself remove their required four-flight link; the spoke merely changes from A to B or C.",
+            "The operating restriction at A leaves only the A-B connection.",
+            "Compared with the earlier network, the A-C city pair is the only full four-flight pair that can disappear."
+          ],
+          "conclusion": "The maximum reduction is 4 flights."
+        }
+      }
+    },
+    "cat-2017-s1-08": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "With two cars on A-M-B, each takes 9 minutes on A-M and 20.9 minutes on M-B, totaling 29.9.",
+            "With two cars on A-N-B, each takes 21 minutes on A-N and 9 minutes on N-B, totaling 30.",
+            "A 3–1 split lets a car on the crowded route switch and improve its time, while the 2–2 split is stable."
+          ],
+          "conclusion": "Two cars are assigned to A-N-B."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "Under the stable 2–2 allocation, A-M-B takes 9 + 20.9 = 29.9 minutes.",
+            "A-N-B takes 21 + 9 = 30.0 minutes.",
+            "Subtract the two route times."
+          ],
+          "conclusion": "The difference is 30.0 - 29.9 = 0.1 minute (option B)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "Test the stable split across the three routes while remembering that M-N cars share A-M with M-B cars and N-B with N-B cars.",
+            "One car on A-M-B, two on A-M-N-B, and one on A-N-B gives every route a 32-minute travel time.",
+            "With only one M-N car, a car on A-M-B can switch to M-N and save time; putting more than two there either violates the no-all-on-one-route condition or creates another profitable switch."
+          ],
+          "conclusion": "Two cars must be assigned to A-M-N-B."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "For the stable 1–2–1 allocation, three cars share A-M, so that leg takes 12 minutes; three share N-B, so that leg also takes 12 minutes.",
+            "One A-M-B car takes 12 + 20 = 32 minutes, and one A-N-B car takes 20 + 12 = 32 minutes.",
+            "The two M-N cars take 12 + 8 + 12 = 32 minutes."
+          ],
+          "conclusion": "The minimum stable travel time is 32 minutes (option B)."
+        }
+      }
+    },
+    "cat-2017-s2-01": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "Party 1 and Party 2 each receive 15% of 800 = 120 pizzas; Party 3 receives 560.",
+            "Overall thin-crust pizzas total 37.5% of 800 = 300.",
+            "Party 1 has 60% of 120 = 72 thin pizzas and Party 2 has 55% of 120 = 66, leaving 300 - 72 - 66 for Party 3."
+          ],
+          "conclusion": "Party 3 receives 162 thin-crust pizzas (option B)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "Overall normal-cheese pizzas total 52% of 800 = 416.",
+            "Party 2 contributes 30% of 120 = 36 and Party 3 contributes 65% of 560 = 364.",
+            "The remainder belongs to Party 1."
+          ],
+          "conclusion": "Party 1 requires 416 - 36 - 364 = 16 normal-cheese pizzas (option C)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "Party 2 has 36 normal-cheese pizzas. Half are thin, so T-NC = 18 and D-NC = 18.",
+            "Its 66 thin pizzas therefore include T-EC = 66 - 18 = 48.",
+            "From the 120 total, D-EC = 120 - 18 - 18 - 48 = 36."
+          ],
+          "conclusion": "The difference is 48 - 36 = 12 pizzas (option B)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "Party 1 has 16 normal-cheese pizzas; 25% deep-dish gives D-NC = 4 and T-NC = 12. Since it has 72 thin pizzas, T-EC = 60, leaving D-EC = 44.",
+            "T-EC costs Rs. 500 and D-EC costs Rs. 550. T-NC and D-NC each cost three-fifths of Rs. 550 = Rs. 330.",
+            "The bill is 12×330 + 60×500 + 4×330 + 44×550."
+          ],
+          "conclusion": "The total is Rs. 59,480 (option A)."
+        }
+      }
+    },
+    "cat-2017-s2-02": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "Use the row constraints to restore each erased 0/1 cell, then compare original row totals with final column totals.",
+            "The original E1–E6 totals are 31, 46, 36, 25, 38, and 23; the post-change totals are 18, 76, 79, 21, 45, and 61.",
+            "Only E1 and E4 fall."
+          ],
+          "conclusion": "Two electives have decreased enrolment (option C)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "The E2 increase of 30 fixes its erased outbound cells as zeroes and gives its final total as 76.",
+            "The E1/E4 and E4/E6 relations fix the remaining erased cells.",
+            "Summing the completed destination columns gives E1 through E6 as 18, 76, 79, 21, 45, and 61."
+          ],
+          "conclusion": "The correct sequence is 18, 76, 79, 21, 45, 61 (option D)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "Compare each change with its original enrolment rather than comparing raw changes alone.",
+            "E6 rises from 23 to 61, an increase of 38.",
+            "Its percentage increase is 38/23, about 165%, larger than the relative change for the other courses."
+          ],
+          "conclusion": "E6 has the largest percentage change (option D)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "E1 is the only course below 20 after reshuffling, so everyone who left E1 must return to it.",
+            "After reversing those E1 departures, the final E1–E6 totals become 40, 71, 69, 20, 41, and 59.",
+            "Sort these totals from largest to smallest."
+          ],
+          "conclusion": "The order is E2, E3, E6, E5, E1, E4 (option A)."
+        }
+      }
+    },
+    "cat-2017-s2-03": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "Equal total asset values and equal gold-coin counts mean the non-coin assets must also be equal across the children.",
+            "The Rs. 210 lakh in deposits, house, and flats therefore gives Rs. 70 lakh of non-coin assets per child.",
+            "The only allocation consistent with Neeta having the least deposit and Geeta the highest gives Seeta the Rs. 50 lakh house plus Rs. 20 lakh in deposits."
+          ],
+          "conclusion": "Seeta receives Rs. 20 lakh in deposits (option C)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "Each child's non-coin share is Rs. 70 lakh.",
+            "Neeta must receive the least deposit, so assigning her two Rs. 30 lakh flats leaves only Rs. 10 lakh as her deposit.",
+            "The alternative allocations do not preserve both equal values and the required deposit ordering."
+          ],
+          "conclusion": "Neeta receives 2 flats."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "Under the new ratios, Seeta's share is one-third of both total assets and gold coins, so her non-coin share is one-third of the Rs. 210 lakh non-coin pool = Rs. 70 lakh.",
+            "The conditions force Seeta to take the Rs. 50 lakh house and Rs. 20 lakh deposit, while Geeta takes all three flats.",
+            "Let the gold-coin shares be 2x, 3x, and 4x. Equating the 1:2:3 total-value shares with the fixed non-coin amounts gives x = 10."
+          ],
+          "conclusion": "The total number of coins is 2x + 3x + 4x = 9×10 = 90 (option B)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "Seeta receives one-third of the total value and one-third of the gold coins.",
+            "Therefore her share of the non-coin pool is one-third of Rs. 210 lakh = Rs. 70 lakh.",
+            "The three-flats condition assigns the flats elsewhere, so Seeta's non-coin share is the Rs. 50 lakh house plus deposits."
+          ],
+          "conclusion": "Seeta's deposit is Rs. 70 lakh - Rs. 50 lakh = Rs. 20 lakh."
+        }
+      }
+    },
+    "cat-2017-s2-04": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "The chart fixes the multiset of repair costs as two 1s, one 2, three 3s, one 4, one 5, and two 6s.",
+            "Combining parity/divisibility restrictions with the distinct costs for Dorms 4–9 forces Dorm 7 to be extensive and keeps Dorm 5 at no more than 4.",
+            "Dorm 10, however, can take either a low cost or a cost of 6 in valid assignments."
+          ],
+          "conclusion": "It is not necessary that Dorm 10 cost no more than Rs. 4 crore (option D)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "Apply the chart frequencies and the odd-dorm restriction that rules out light repairs for Dorms 1, 3, 5, 7, and 9.",
+            "The distinct-cost condition for Dorms 4–9 fixes the feasible odd-dorm cost pattern up to swaps that do not change its sum.",
+            "Adding the five odd-numbered dorm costs gives the same total in every valid arrangement."
+          ],
+          "conclusion": "The odd-numbered dorms cost Rs. 19 crore in total."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "Four women's dorms must total Rs. 20 crore. With the available costs, the only compatible cost combination is 6, 6, 5, and 3.",
+            "The two Rs. 6 crore dorms must include Dorms 7 and 10, and the sole women's dorm among Dorms 1–5 must account for the Rs. 5 crore slot.",
+            "The remaining Rs. 3 crore women's dorm cannot be Dorm 1, 3, or 5, so it must be Dorm 9."
+          ],
+          "conclusion": "Dorm 9 costs Rs. 3 crore."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "The women's-dorm costs must be 6, 6, 5, and 3.",
+            "Dorms 7 and 10 are the two feasible Rs. 6 crore dorms in the required arrangement.",
+            "Thus Dorm 10 is necessarily among the four women's dorms."
+          ],
+          "conclusion": "Dorm 10 is a women's dorm (option D)."
+        }
+      }
+    },
+    "cat-2017-s2-05": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "Cup 2 must have the minimum even rating. It cannot be 4 or more without leaving too few distinct values, so it is rated 2.",
+            "Cup 3 is twice Cup 5 and is the only other even-rated cup, forcing Cup 5 = 3 and Cup 3 = 6; Cup 1 then takes 5.",
+            "Ooty must be highest at 9, leaving Himachal in Cup 6 with the second-highest rating 7."
+          ],
+          "conclusion": "The second-highest rating is 7."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "The forced rating pattern is Cup 2 = 2, Cup 5 = 3, Cup 1 = 5, Cup 3 = 6, Cup 6 = 7, and the remaining cup = 9.",
+            "Ooty has the highest rating and cannot be in Cup 3.",
+            "The only cup carrying the highest rating 9 is Cup 4."
+          ],
+          "conclusion": "Ooty is in Cup 4."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "The ratings below the top two are fixed at 6, 5, 3, and 2.",
+            "Munnar must rank below Wayanad, which must rank below Assam.",
+            "If Munnar is not the minimum, it takes rating 3; Wayanad must then take the next usable rating 5, with Assam above it."
+          ],
+          "conclusion": "Wayanad's rating is 5 (option B)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "Ooty is in Cup 4. For Wayanad's cup to be consecutive with it, Wayanad must be in Cup 3 or Cup 5.",
+            "Cup 3 has rating 6 and cannot be Wayanad because Assam must rate higher while the only higher teas are already constrained. Therefore Wayanad is in Cup 5.",
+            "This placement leaves Darjeeling able to occupy Cup 1 (or Cup 3), while the other listed claims violate the rating order."
+          ],
+          "conclusion": "Cup 1 may contain Darjeeling tea (option B)."
+        }
+      }
+    },
+    "cat-2017-s2-06": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "From c5, c2 is in the same column, g5 is in the same row, and a3 and g1 lie on diagonals.",
+            "The piece at g3 is neither in the same row/column nor on a diagonal from c5.",
+            "No intervening piece blocks the four aligned targets."
+          ],
+          "conclusion": "The queen attacks 4 pieces (option C)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "Test each proposed queen square against pieces at a1, a3, b4, d7, h7, and h8, respecting blockers.",
+            "Queens at f8, a7, and c1 each attack only two of the pieces.",
+            "A queen at d3 attacks a3 along the row and d7 and h7 along its file/diagonal, for three attacks."
+          ],
+          "conclusion": "d3 produces the maximum (option D)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "Eliminate every square sharing an unobstructed row, column, or diagonal with one of the six pieces.",
+            "The surviving queen squares are e2, f2, g2, and g5.",
+            "From each of these squares, every target is either unaligned or blocked."
+          ],
+          "conclusion": "There are 4 such positions (option C)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "A queen at d5 attacks the other 7 squares in its row and 7 in its column.",
+            "Its four diagonals contain 4, 3, 3, and 3 squares, adding 13 more attacked squares. These sets do not overlap except at the queen.",
+            "Of the other 63 squares, 7 + 7 + 13 = 27 are attacked."
+          ],
+          "conclusion": "The safe squares number 63 - 27 = 36 (option C)."
+        }
+      }
+    },
+    "cat-2017-s2-07": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "Jayanta, Ajit, and Byomkesh must use the same seat letter in consecutive rows while paying three different amounts. The only compatible run is rows 10, 11, and 12.",
+            "Jayanta is therefore in row 10 in a charged aisle seat.",
+            "Manik sits next to Jayanta, so Manik is in the same row."
+          ],
+          "conclusion": "Manik is in row 10 (option A)."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "The consecutive Jayanta-Ajit-Byomkesh placement is in rows 10, 11, and 12 using an aisle-seat letter.",
+            "An aisle seat in row 10 costs Rs. 500 extra; row 11 costs Rs. 400 and row 12 costs Rs. 1,000.",
+            "Jayanta occupies the first row of that ordered run."
+          ],
+          "conclusion": "Jayanta pays Rs. 500 extra (option C)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "The charge total and seat-type counts force Gargi and Kikira into adjacent seats in row 13.",
+            "Every seat in row 13 carries the Rs. 1,000 extra-legroom charge.",
+            "Their two charges contribute Rs. 2,000 to the Rs. 4,600 total."
+          ],
+          "conclusion": "Gargi pays Rs. 1,000 extra (option D)."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "A consistent placement has the Jayanta/Ajit/Byomkesh run in rows 10–12, Gargi and Kikira in row 13, and Prodosh and Tapesh in consecutive rows 20 and 21.",
+            "Prodosh's charged seat in row 20 contributes Rs. 200.",
+            "Rows after 20 have no extra charge, so Tapesh in row 21 is the unique zero-charge passenger."
+          ],
+          "conclusion": "Tapesh pays no extra amount (option D)."
+        }
+      }
+    },
+    "cat-2017-s2-08": {
+      "questions": {
+        "1": {
+          "verification": "agreed",
+          "steps": [
+            "With at most two scans out of place, either every finger remains in its original position or exactly two positions exchange fingers.",
+            "There is 1 unchanged sequence.",
+            "Choose the two exchanged positions in C(5,2) = 10 ways."
+          ],
+          "conclusion": "The total number of allowed sequences is 1 + 10 = 11."
+        },
+        "2": {
+          "verification": "agreed",
+          "steps": [
+            "A finger may move at most one position, so valid changes consist of disjoint swaps of adjacent fingers.",
+            "For five distinct fingers there is 1 unchanged sequence, 4 single adjacent swaps, and 3 ways to make two non-overlapping adjacent swaps.",
+            "No longer move or overlapping swap is allowed."
+          ],
+          "conclusion": "The total is 1 + 4 + 3 = 8 sequences (option C)."
+        },
+        "3": {
+          "verification": "agreed",
+          "steps": [
+            "For six scans with one repeated finger, the unchanged sequence contributes 1.",
+            "When exactly two positions are out of place, count distinct transpositions. The repeated symbol makes one swap duplicate the unchanged sequence and merges some nominally different swaps.",
+            "The distinct nontrivial swaps total 14."
+          ],
+          "conclusion": "The total is 1 + 14 = 15 sequences."
+        },
+        "4": {
+          "verification": "agreed",
+          "steps": [
+            "For LRLTIM, enumerate disjoint adjacent swaps while removing duplicates caused by the two L scans.",
+            "Starting with the unchanged sequence, the valid distinct patterns group as 5 beginning with a swap at positions 1–2, 3 beginning with a swap at 2–3, 2 beginning with a swap at 3–4, and one each from the remaining single-swap cases.",
+            "Adding only distinct sequences avoids double-counting arrangements in which the identical L scans exchange roles."
+          ],
+          "conclusion": "There are 13 allowed sequences (option C)."
+        }
+      }
+    }
+  }
+}

@@ -67,11 +67,7 @@
             }
           ],
           "correct_answer": "10:10",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         },
         {
           "number": 2,
@@ -95,11 +91,7 @@
             }
           ],
           "correct_answer": "10:25",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 3,
@@ -123,11 +115,7 @@
             }
           ],
           "correct_answer": "10:10",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         },
         {
           "number": 4,
@@ -151,11 +139,7 @@
             }
           ],
           "correct_answer": "10",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         }
       ],
       "source": {
@@ -250,11 +234,7 @@
             }
           ],
           "correct_answer": "37%",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         },
         {
           "number": 2,
@@ -278,11 +258,7 @@
             }
           ],
           "correct_answer": "300",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         },
         {
           "number": 3,
@@ -306,11 +282,7 @@
             }
           ],
           "correct_answer": "6000",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         },
         {
           "number": 4,
@@ -334,11 +306,7 @@
             }
           ],
           "correct_answer": "94.7%",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         }
       ],
       "source": {
@@ -392,33 +360,21 @@
             }
           ],
           "correct_answer": "3or 10",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         },
         {
           "number": 2,
           "text": "If the number of candidates who are at or above the 90th percentile overall and also at or\nabove the 80th percentile in all three sections in CET is actually a multiple of 5, what is the\nnumber of candidates who are at or above the 90th percentile overall and at or above the 80th\npercentile in both P and M in CET? (TITA)",
           "options": [],
           "correct_answer": "60",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": null
         },
         {
           "number": 3,
           "text": "If the number of candidates who are at or above the 90th percentile overall and also at or\nabove the 80th percentile in all three sections in CET is actually a multiple of 5, then how many\ncandidates were shortlisted for the AET for AIE? (TITA)",
           "options": [],
           "correct_answer": "170",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": null
         },
         {
           "number": 4,
@@ -442,11 +398,7 @@
             }
           ],
           "correct_answer": "299",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         }
       ],
       "source": {
@@ -468,7 +420,7 @@
       "section": "DI",
       "difficulty": null,
       "difficulty_basis": "Not stated in the public source.",
-      "set_text": "Simple Happiness index (SHI) of a country is computed on the basis of three parameters: social\nsupport (S), freedom to life choices (F) and corruption perception (C). Each of these three parameters\nis measured on a scale of 0 to 8 (integers only). A country is then categorized based on the total score\nobtained by summing the scores of ail the three parameters, as shown in the following table:\nFollowing diagram depicts the frequency distribution of the scores in S, F and C of 10 countries -\nAmda, Benga, Calla, Delma, Eppa, Varsa, Wanna, Xanda, Yanga and Zooma:",
+      "set_text": "Simple Happiness index (SHI) of a country is computed on the basis of three parameters: social\nsupport (S), freedom to life choices (F) and corruption perception (C). Each of these three parameters\nis measured on a scale of 0 to 8 (integers only). A country is then categorized based on the total score\nobtained by summing the scores of all the three parameters, as shown in the following table:\nFollowing diagram depicts the frequency distribution of the scores in S, F and C of 10 countries -\nAmda, Benga, Calla, Delma, Eppa, Varsa, Wanna, Xanda, Yanga and Zooma:",
       "structured_data": [
         {
           "type": "table",
@@ -505,22 +457,14 @@
           "text": "What is Amda's score in F? (TITA)",
           "options": [],
           "correct_answer": "1",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": null
         },
         {
           "number": 2,
           "text": "What is Zooma's score in S? (TITA)",
           "options": [],
           "correct_answer": "6",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": null
         },
         {
           "number": 3,
@@ -544,11 +488,7 @@
             }
           ],
           "correct_answer": "15",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         },
         {
           "number": 4,
@@ -572,11 +512,7 @@
             }
           ],
           "correct_answer": "1",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         }
       ],
       "source": {
@@ -630,11 +566,7 @@
             }
           ],
           "correct_answer": "(1,0)",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         },
         {
           "number": 2,
@@ -658,11 +590,7 @@
             }
           ],
           "correct_answer": "(0,2)",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         },
         {
           "number": 3,
@@ -686,11 +614,7 @@
             }
           ],
           "correct_answer": "150",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         },
         {
           "number": 4,
@@ -714,11 +638,7 @@
             }
           ],
           "correct_answer": "AneekworkedonlyinteamsT1,T3,T4,andT5",
-          "correct_option": "D",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "D"
         }
       ],
       "source": {
@@ -740,7 +660,7 @@
       "section": "LR",
       "difficulty": null,
       "difficulty_basis": "Not stated in the public source.",
-      "set_text": "In a square layout of size 5m × 5m, 25 equal sized square platforms of different heights are built. The\nheights (in metres) of individual platforms are as shown below:\nIndividuals (all of same height) are seated on these platforms. We say an individual A can reach an\nindividual B if all the three following conditions are met:\n(i) A and B are In the same row or column\n(ii) A is at a lower height than B\n(iii) If there is/are any individual(s) between A and B, such individual(s) must be at a height tower\nthan that of A.\nThus in the table given above, consider the Individual seated at height 8 on 3rd row and 2nd column.\nHe can be reached by four individuals. He can be reached by the individual on his left at height 7, by\nthe two individuals on his right at heights of 4 and 6 and by the individual above at height 5.\nRows in the layout are numbered from top to bottom and columns are numbered from left to right.",
+      "set_text": "In a square layout of size 5m × 5m, 25 equal sized square platforms of different heights are built. The\nheights (in metres) of individual platforms are as shown below:\nIndividuals (all of same height) are seated on these platforms. We say an individual A can reach an\nindividual B if all the three following conditions are met:\n(i) A and B are in the same row or column\n(ii) A is at a lower height than B\n(iii) If there is/are any individual(s) between A and B, such individual(s) must be at a height lower\nthan that of A.\nThus in the table given above, consider the individual seated at height 8 on 3rd row and 2nd column.\nHe can be reached by four individuals. He can be reached by the individual on his left at height 7, by\nthe two individuals on his right at heights of 4 and 6 and by the individual above at height 5.\nRows in the layout are numbered from top to bottom and columns are numbered from left to right.",
       "structured_data": [
         {
           "type": "table",
@@ -813,11 +733,7 @@
             }
           ],
           "correct_answer": "7",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 2,
@@ -841,11 +757,7 @@
             }
           ],
           "correct_answer": "Theycannotbereachedbyanyone.",
-          "correct_option": "D",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "D"
         },
         {
           "number": 3,
@@ -869,11 +781,7 @@
             }
           ],
           "correct_answer": "thefourthcolumn",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 4,
@@ -897,11 +805,7 @@
             }
           ],
           "correct_answer": "Eachrowhasatleasttwoindividualswhocan bereachedbyanequal number of\nindividuals",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         }
       ],
       "source": {
@@ -954,11 +858,7 @@
             }
           ],
           "correct_answer": "180",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 2,
@@ -982,33 +882,21 @@
             }
           ],
           "correct_answer": "96",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 3,
           "text": "Suppose the 10 cities are divided into 4 distinct groups G1, G2, G3, G4 having 3, 3, 2 and 2\ncities respectively and that G1 consists of cities named A, B and C. Further, suppose that direct\nflights are allowed only between two cities satisfying one of the following:\n1. Both cities are in G1\n2. Between A and any city in G2\n3. Between B and any city in G3\n4. Between C and any city in G4\nThen the minimum number of direct flights that satisfies the underlying principle of the airline\nis: (TITA)",
           "options": [],
-          "correct_answer": "40flights",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_answer": "40",
+          "correct_option": null
         },
         {
           "number": 4,
           "text": "Suppose the 10 cities are divided into 4 distinct groups G1, G2, G3, G4 having 3, 3, 2 and 2\ncities respectively and that G1 consists of cities named A, B and C. Further, suppose that direct\nflights are allowed only between two cities satisfying one of the following:\n1. Both cities are in G1\n2. Between A and any city in G2\n3. Between B and any city in G3\n4. Between C and any city in G4\nHowever, due to operational difficulties at A, it was later decided that the only flights that would\noperate at A would be those to and from B. Cities in G2 would have to be assigned to G3 or to\nG4.\nWhat would be the maximum reduction in the number of direct flights as compared to the\nsituation before the operational difficulties arose? (TITA)",
           "options": [],
-          "correct_answer": "4flights",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_answer": "4",
+          "correct_option": null
         }
       ],
       "source": {
@@ -1045,11 +933,7 @@
           "text": "How many cars would be asked to take the route A-N-B, that is Akala-Nanur-Bakala route, by\nthe police department? (TITA)",
           "options": [],
           "correct_answer": "2",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": null
         },
         {
           "number": 2,
@@ -1073,22 +957,14 @@
             }
           ],
           "correct_answer": "0.1",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         },
         {
           "number": 3,
           "text": "A new one-way road is built from M to N. Each car now has three possible routes to travel\nfrom A to B: A-M-B, A-N-B and A-M-N-B. On the road from M to N, one car takes 7 minutes and\neach additional car increases the travel time per car by 1 minute. Assume that any car taking the\nA-M-N-B route travels the A-M portion at the same time as other cars taking the A-M-B route,\nand the N-B portion at the same time as other cars taking the A-N-B route.\nHow many cars would the police department order to take the A-M-N-B route so that it is not\npossible for any car to reduce its travel time by not following the order while the other cars\nfollow the order? (Assume that the police department would never order all the cars to take the\nsame route.)\n(TITA)",
           "options": [],
           "correct_answer": "2",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": null
         },
         {
           "number": 4,
@@ -1112,11 +988,7 @@
             }
           ],
           "correct_answer": "32",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         }
       ],
       "source": {
@@ -1201,11 +1073,7 @@
             }
           ],
           "correct_answer": "162",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         },
         {
           "number": 2,
@@ -1229,11 +1097,7 @@
             }
           ],
           "correct_answer": "16",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 3,
@@ -1257,11 +1121,7 @@
             }
           ],
           "correct_answer": "12",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         },
         {
           "number": 4,
@@ -1285,11 +1145,7 @@
             }
           ],
           "correct_answer": "Rs.59480",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         }
       ],
       "source": {
@@ -1299,7 +1155,7 @@
           10,
           11
         ],
-        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
         "supplemental_page_reference": 2
       }
     },
@@ -1311,24 +1167,13 @@
       "section": "DI",
       "difficulty": null,
       "difficulty_basis": "Not stated in the public source.",
-      "set_text": "There were seven elective courses – E1 to E7 - running in a specific term in a college. Each of the 300\nstudents enrolled had chosen just one elective from among these seven. However, before the start of\nthe term, E7 was withdrawn as the instructor concerned had left the college. The students who had\nopted for E7 were allowed to join any of the remaining electives. Also, the students who had chosen\nother electives were given one chance to change their choice. The table below captures the\nmovement of the students from one elective to another during this process. Movement from one\nelective to the same elective simply means no movement. Some numbers in the table got accidentally\nerased; however,it is known that these were either 0 or 1.\nFurther, the following are known:\n1. Before the change process there were 6 more students in E1 than in E4, but after the reshuffle, the\nnumber of students in E4 was 3 more than that in E1.\n2. The number of students in E2 increased by 30 after the change process.\n3. Before the change process, E4 had 2 more students than E6, while E2 had 10 more students than\nE3.",
+      "set_text": "There were seven elective courses – E1 to E7 - running in a specific term in a college. Each of the 300\nstudents enrolled had chosen just one elective from among these seven. However, before the start of\nthe term, E7 was withdrawn as the instructor concerned had left the college. The students who had\nopted for E7 were allowed to join any of the remaining electives. Also, the students who had chosen\nother electives were given one chance to change their choice. The table below captures the\nmovement of the students from one elective to another during this process. Movement from one\nelective to the same elective simply means no movement. Some numbers in the table got accidentally\nerased; however, it is known that these were either 0 or 1.\nFurther, the following are known:\n1. Before the change process there were 6 more students in E1 than in E4, but after the reshuffle, the\nnumber of students in E4 was 3 more than that in E1.\n2. The number of students in E2 increased by 30 after the change process.\n3. Before the change process, E4 had 2 more students than E6, while E2 had 10 more students than\nE3.",
       "structured_data": [
         {
           "type": "table",
           "rows": [
             [
-              "",
-              "",
-              "To Elective",
-              "",
-              "",
-              "",
-              "",
-              ""
-            ],
-            [
-              "",
-              "",
+              "From / To",
               "E1",
               "E2",
               "E3",
@@ -1337,7 +1182,6 @@
               "E6"
             ],
             [
-              "e\nv\nit\nc\ne\nlE\nm\no\nr\nF",
               "E1",
               "9",
               "5",
@@ -1347,7 +1191,6 @@
               "2"
             ],
             [
-              "",
               "E2",
               "",
               "34",
@@ -1357,7 +1200,6 @@
               "2"
             ],
             [
-              "",
               "E3",
               "2",
               "6",
@@ -1367,7 +1209,6 @@
               "2"
             ],
             [
-              "",
               "E4",
               "",
               "3",
@@ -1377,7 +1218,6 @@
               "4"
             ],
             [
-              "",
               "E5",
               "",
               "5",
@@ -1387,7 +1227,6 @@
               ""
             ],
             [
-              "",
               "E6",
               "",
               "7",
@@ -1397,7 +1236,6 @@
               "9"
             ],
             [
-              "",
               "E7",
               "4",
               "16",
@@ -1439,11 +1277,7 @@
             }
           ],
           "correct_answer": "2",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 2,
@@ -1467,11 +1301,7 @@
             }
           ],
           "correct_answer": "18,76,79,21,45,61",
-          "correct_option": "D",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "D"
         },
         {
           "number": 3,
@@ -1495,11 +1325,7 @@
             }
           ],
           "correct_answer": "E6",
-          "correct_option": "D",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "D"
         },
         {
           "number": 4,
@@ -1523,11 +1349,7 @@
             }
           ],
           "correct_answer": "E2,E3,E6,E5,E1,E4",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         }
       ],
       "source": {
@@ -1537,7 +1359,7 @@
           9,
           10
         ],
-        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
         "supplemental_page_reference": 3
       }
     },
@@ -1581,22 +1403,14 @@
             }
           ],
           "correct_answer": "20",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 2,
           "text": "How many flats did Neeta receive? (TITA)",
           "options": [],
-          "correct_answer": "2flats",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_answer": "2",
+          "correct_option": null
         },
         {
           "number": 3,
@@ -1620,22 +1434,14 @@
             }
           ],
           "correct_answer": "90",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         },
         {
           "number": 4,
           "text": "The value of the assets distributed among Neeta, Seeta and Geeta was in the ratio of 1:2:3,\nwhile the gold coins were distributed among them in the ratio of 2:3:4. One child got all three\nflats and she did not get the house. One child, other than Geeta, got Rs. 30 lakh in bank\ndeposits.\nHow much did Seeta get in bank deposits (in lakhs of rupees)? (TITA)",
           "options": [],
-          "correct_answer": "20Lakh",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_answer": "20",
+          "correct_option": null
         }
       ],
       "source": {
@@ -1645,7 +1451,7 @@
           3,
           4
         ],
-        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
         "supplemental_page_reference": 4
       }
     },
@@ -1657,7 +1463,7 @@
       "section": "LR",
       "difficulty": null,
       "difficulty_basis": "Not stated in the public source.",
-      "set_text": "At a management school, the oldest 10 dorms, numbered 1 to 10, need to be repaired urgently, The\ndiagram represents the estimated repair costs (in Rs. Crores) for the 10 dorms. For any dorm, the\nestimated repair cost (in Rs. Crores) is an integer. Repairs with estimated cost Rs. 1 or 2 Crores are\nconsidered light repairs, repairs with estimated cost Rs. 3 or 4 are considered moderate repairs and\nrepairs with estimated cost Rs. 5 or 6 Crores are considered extensive repairs.\nFurther, the following are known:\n1. Odd-numbered dorms do not need light repair; even-numbered dorms do not need moderate\nrepair and dorms, whose numbers are divisible by 3, do not need extensive repair .\n2. Dorms 4 to 9 all need different repair costs, with Dorm 7 needing the maximum and Dorm 8\nneeding the minimum",
+      "set_text": "At a management school, the oldest 10 dorms, numbered 1 to 10, need to be repaired urgently. The\ndiagram represents the estimated repair costs (in Rs. Crores) for the 10 dorms. For any dorm, the\nestimated repair cost (in Rs. Crores) is an integer. Repairs with estimated cost Rs. 1 or 2 Crores are\nconsidered light repairs, repairs with estimated cost Rs. 3 or 4 are considered moderate repairs and\nrepairs with estimated cost Rs. 5 or 6 Crores are considered extensive repairs.\nFurther, the following are known:\n1. Odd-numbered dorms do not need light repair; even-numbered dorms do not need moderate\nrepair and dorms, whose numbers are divisible by 3, do not need extensive repair.\n2. Dorms 4 to 9 all need different repair costs, with Dorm 7 needing the maximum and Dorm 8\nneeding the minimum",
       "structured_data": [],
       "figures": [
         {
@@ -1689,37 +1495,25 @@
             }
           ],
           "correct_answer": "Dorm10repair will costno morethanRs.4Crores",
-          "correct_option": "D",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "D"
         },
         {
           "number": 2,
           "text": "What is the total cost of repairing the odd-numbered dorms (in Rs. Crores)? (TITA)",
           "options": [],
-          "correct_answer": "19crore",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_answer": "19",
+          "correct_option": null
         },
         {
           "number": 3,
-          "text": "Suppose further that:\n1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for\nrepair .\n2. Only one of Dorms 1 to 5 is a women's dorm.\nWhat is the cost for repairing Dorm 9 (in Rs. Crores)? (TITA)",
+          "text": "Suppose further that:\n1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for\nrepair.\n2. Only one of Dorms 1 to 5 is a women's dorm.\nWhat is the cost for repairing Dorm 9 (in Rs. Crores)? (TITA)",
           "options": [],
-          "correct_answer": "3crore",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_answer": "3",
+          "correct_option": null
         },
         {
           "number": 4,
-          "text": "Suppose further that:\n1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for\nrepair .\n2. Only one of Dorms 1 to 5 is a women's dorm.\nWhich of the following is a women's dorm?",
+          "text": "Suppose further that:\n1. 4 of the 10 dorms needing repair are women's dorms and need a total of Rs. 20 Crores for\nrepair.\n2. Only one of Dorms 1 to 5 is a women's dorm.\nWhich of the following is a women's dorm?",
           "options": [
             {
               "label": "A",
@@ -1739,11 +1533,7 @@
             }
           ],
           "correct_answer": "Dorm10",
-          "correct_option": "D",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "D"
         }
       ],
       "source": {
@@ -1752,7 +1542,7 @@
         "page_references": [
           6
         ],
-        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
         "supplemental_page_reference": 5
       }
     },
@@ -1779,22 +1569,14 @@
           "text": "What was the second highest rating given? (TITA)",
           "options": [],
           "correct_answer": "7",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": null
         },
         {
           "number": 2,
           "text": "What was the number of the cup that contained tea from Ooty? (TITA)",
           "options": [],
           "correct_answer": "4",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": null
         },
         {
           "number": 3,
@@ -1818,15 +1600,11 @@
             }
           ],
           "correct_answer": "5",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         },
         {
           "number": 4,
-          "text": "If the cup containg teas from Wayanad and Ooty had consecutive numbers, which of the\nfollowing may be true ?",
+          "text": "If the cups containing teas from Wayanad and Ooty had consecutive numbers, which of the\nfollowing may be true ?",
           "options": [
             {
               "label": "A",
@@ -1846,11 +1624,7 @@
             }
           ],
           "correct_answer": "Cup1containsteafromDarjeeling",
-          "correct_option": "B",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "B"
         }
       ],
       "source": {
@@ -1859,7 +1633,7 @@
         "page_references": [
           13
         ],
-        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
         "supplemental_page_reference": 7
       }
     },
@@ -1883,7 +1657,7 @@
       "questions": [
         {
           "number": 1,
-          "text": "If the queen is at c5, and the other pieces at positions c2, gl, g3, g5 and a3, how many are\nunder attack by the queen? There are no other pieces on the board.",
+          "text": "If the queen is at c5, and the other pieces at positions c2, g1, g3, g5 and a3, how many are\nunder attack by the queen? There are no other pieces on the board.",
           "options": [
             {
               "label": "A",
@@ -1903,15 +1677,11 @@
             }
           ],
           "correct_answer": "4",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 2,
-          "text": "If the other pieces are only at positions al, a3, b4, d7, h7 and h8, then which of the following\npositions of the queen results in the maximum number of pieces being under attack?",
+          "text": "If the other pieces are only at positions a1, a3, b4, d7, h7 and h8, then which of the following\npositions of the queen results in the maximum number of pieces being under attack?",
           "options": [
             {
               "label": "A",
@@ -1931,15 +1701,11 @@
             }
           ],
           "correct_answer": "d3",
-          "correct_option": "D",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "D"
         },
         {
           "number": 3,
-          "text": "If the other pieces are only at positions al, a3, b4, d7, h7 and h8, then from how many\npositions the queen cannot attack any of the pieces?",
+          "text": "If the other pieces are only at positions a1, a3, b4, d7, h7 and h8, then from how many\npositions the queen cannot attack any of the pieces?",
           "options": [
             {
               "label": "A",
@@ -1959,11 +1725,7 @@
             }
           ],
           "correct_answer": "4",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 4,
@@ -1987,11 +1749,7 @@
             }
           ],
           "correct_answer": "36",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         }
       ],
       "source": {
@@ -2001,7 +1759,7 @@
           4,
           5
         ],
-        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
         "supplemental_page_reference": 8
       }
     },
@@ -2045,11 +1803,7 @@
             }
           ],
           "correct_answer": "10",
-          "correct_option": "A",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "A"
         },
         {
           "number": 2,
@@ -2073,11 +1827,7 @@
             }
           ],
           "correct_answer": "Rs500",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 3,
@@ -2101,11 +1851,7 @@
             }
           ],
           "correct_answer": "Rs1000",
-          "correct_option": "D",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "D"
         },
         {
           "number": 4,
@@ -2129,11 +1875,7 @@
             }
           ],
           "correct_answer": "Tapesh",
-          "correct_option": "D",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "D"
         }
       ],
       "source": {
@@ -2143,7 +1885,7 @@
           7,
           8
         ],
-        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
         "supplemental_page_reference": 9
       }
     },
@@ -2169,16 +1911,12 @@
           "number": 1,
           "text": "How many different sequences of scans are allowed for any given person's original scan?\n(TITA)",
           "options": [],
-          "correct_answer": "11Outcomes",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_answer": "11",
+          "correct_option": null
         },
         {
           "number": 2,
-          "text": "How many different sequences are allowed for any given person's original scan?",
+          "text": "The lab has decided to allow variations of the original sequence so that each finger may move by at most one position from its original place. For example, if TIMRL is the original sequence, ITRML is allowed, but LIMRT is not.\nHow many different sequences are allowed for any given person's original scan?",
           "options": [
             {
               "label": "A",
@@ -2198,26 +1936,18 @@
             }
           ],
           "correct_answer": "8",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         },
         {
           "number": 3,
-          "text": "How many different sequences of scans are allowed for any given person's original scan?\n(TITA)",
+          "text": "The lab has now decided to require six scans in the pass sequence, where exactly one finger is scanned twice and each other finger is scanned once, in any order. For example, TIMTRL is a possible sequence.\nSuppose the lab allows a variation of the original six-input sequence in which at most two scans are out of place, while preserving the same repeated finger.\nHow many different sequences of scans are allowed for any given person's original scan? (TITA)",
           "options": [],
-          "correct_answer": "15Outcomes",
-          "correct_option": null,
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_answer": "15",
+          "correct_option": null
         },
         {
           "number": 4,
-          "text": "How many different sequences of scans are allowed if the original scan sequence is LRLTIM?",
+          "text": "The lab has now decided to require six scans in the pass sequence, where exactly one finger is scanned twice and each other finger is scanned once, in any order. For example, TIMTRL is a possible sequence.\nSuppose each scan may move by at most one position from its place in the original six-input sequence, while preserving the same repeated finger.\nHow many different sequences are allowed if the original scan sequence is LRLTIM?",
           "options": [
             {
               "label": "A",
@@ -2237,11 +1967,7 @@
             }
           ],
           "correct_answer": "13",
-          "correct_option": "C",
-          "solution": {
-            "status": "answer_key_only",
-            "explanation": "The public source provides the keyed answer but no written derivation."
-          }
+          "correct_option": "C"
         }
       ],
       "source": {
@@ -2251,7 +1977,7 @@
           12,
           13
         ],
-        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
+        "supplemental_readable_pdf_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf",
         "supplemental_page_reference": 10
       }
     }

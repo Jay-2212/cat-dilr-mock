@@ -3,7 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "manifest:update": "node scripts/generate-manifest.mjs",
+    "manifest:check": "node scripts/generate-manifest.mjs --check",
     "validate:data": "node scripts/validate-data.mjs",
-    "test": "npm run validate:data && node --check app.js"
+    "test:runtime": "playwright test",
+    "test": "npm run validate:data && npm run manifest:check && node --check app.js && npm run test:runtime"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.0"
   }
 }

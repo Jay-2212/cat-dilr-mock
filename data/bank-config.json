@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "title": "CAT DILR Mock",
+  "scope": "Verified CAT 2017 DILR previous-year questions.",
+  "expected_inventory": [
+    {
+      "year": 2017,
+      "slot": 1,
+      "sets": 8,
+      "questions_per_set": 4
+    },
+    {
+      "year": 2017,
+      "slot": 2,
+      "sets": 8,
+      "questions_per_set": 4
+    }
+  ]
+}

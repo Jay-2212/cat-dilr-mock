@@ -1,17 +1,27 @@
 {
-  "schema_version": "1.0",
-  "generated_on": "2026-07-24",
-  "scope": "Public CAT DILR papers from 2017 and earlier; extraction completed where source quality allowed lossless conversion.",
+  "schema_version": "2.0",
+  "generated": true,
+  "title": "CAT DILR Mock",
+  "scope": "Verified CAT 2017 DILR previous-year questions.",
   "totals": {
     "sets": 16,
-    "questions": 64
+    "questions": 64,
+    "verified_solutions": 64
   },
   "counts_by_year": {
     "2017": {
       "sets": 16,
       "questions": 64,
-      "DI": 6,
-      "LR": 10
+      "slots": {
+        "1": {
+          "sets": 8,
+          "questions": 32
+        },
+        "2": {
+          "sets": 8,
+          "questions": 32
+        }
+      }
     }
   },
   "sets": [
@@ -22,7 +32,11 @@
       "title": "Fast Food Joint",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-1-dilr.json"
+      "structured_item_count": 1,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s1-02",
@@ -31,7 +45,11 @@
       "title": "Kids Survey",
       "section": "DI",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-1-dilr.json"
+      "structured_item_count": 1,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s1-03",
@@ -40,7 +58,11 @@
       "title": "Common Entrance Test",
       "section": "DI",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-1-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s1-04",
@@ -49,7 +71,11 @@
       "title": "Simple Happiness Index",
       "section": "DI",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-1-dilr.json"
+      "structured_item_count": 1,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s1-05",
@@ -58,7 +84,11 @@
       "title": "Team Project",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-1-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s1-06",
@@ -67,7 +97,11 @@
       "title": "Chessboard",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-1-dilr.json"
+      "structured_item_count": 1,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s1-07",
@@ -76,7 +110,11 @@
       "title": "Airlines Company",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-1-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s1-08",
@@ -85,7 +123,11 @@
       "title": "Cars Travel Route",
       "section": "DI",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-1-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s2-01",
@@ -94,7 +136,11 @@
       "title": "Funky Pizzeria",
       "section": "DI",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-2-dilr.json"
+      "structured_item_count": 1,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s2-02",
@@ -103,7 +149,11 @@
       "title": "Electives",
       "section": "DI",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-2-dilr.json"
+      "structured_item_count": 1,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s2-03",
@@ -112,7 +162,11 @@
       "title": "Assets",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-2-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s2-04",
@@ -121,7 +175,11 @@
       "title": "Dorms",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-2-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s2-05",
@@ -130,7 +188,11 @@
       "title": "Tea Tasting",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-2-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s2-06",
@@ -139,7 +201,11 @@
       "title": "Chessboard",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-2-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s2-07",
@@ -148,7 +214,11 @@
       "title": "Eight Friends",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-2-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     },
     {
       "set_id": "cat-2017-s2-08",
@@ -157,42 +227,27 @@
       "title": "Security Scan",
       "section": "LR",
       "question_count": 4,
-      "data_file": "data/cat-2017-slot-2-dilr.json"
+      "structured_item_count": 0,
+      "figure_count": 1,
+      "verified_solution_count": 4,
+      "data_file": "data/all-sets.json",
+      "solutions_file": "data/solutions.json"
     }
   ],
-  "source_status": [
+  "verification_sources": [
     {
-      "year": 2013,
-      "status": "downloaded_not_extracted",
-      "reason": "Careers360 PDF is image-only and lacks machine-readable set boundaries."
+      "id": "2iim",
+      "publisher": "2IIM",
+      "role": "Readable question paper, answer key, and linked video solution reference.",
+      "slot_1_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-1-DILR-2IIM-With-Video-Solutions.pdf",
+      "slot_2_url": "https://online.2iim.com/CAT-question-paper-pdf/CAT-2017-Slot-2-DILR-2IIM-With-Video-Solutions.pdf"
     },
     {
-      "year": 2014,
-      "status": "downloaded_not_extracted",
-      "reason": "Careers360 PDF is image-only and lacks machine-readable set boundaries."
-    },
-    {
-      "year": 2015,
-      "status": "downloaded_not_extracted",
-      "reason": "PDF text layer begins with solutions and is not reliable enough for lossless set extraction."
-    },
-    {
-      "year": 2016,
-      "status": "downloaded_not_extracted",
-      "reason": "Careers360 PDF is image-only and lacks machine-readable set boundaries."
-    },
-    {
-      "year": 2017,
-      "status": "extracted",
-      "sets": 16
+      "id": "time",
+      "publisher": "T.I.M.E.",
+      "role": "Independent written solution and answer-key cross-check.",
+      "slot_1_url": "https://www.time4education.com/notifications/CAT2017_Slot-1-DILR.pdf",
+      "slot_2_url": "https://www.time4education.com/notifications/CAT2017_Slot-2-DILR.pdf"
     }
-  ],
-  "validation": {
-    "valid_json": true,
-    "duplicate_set_ids": [],
-    "all_sets_have_context": true,
-    "all_sets_have_four_questions": true,
-    "all_questions_have_answers": true,
-    "all_referenced_figures_exist": true
-  }
+  ]
 }

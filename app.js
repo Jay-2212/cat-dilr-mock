@@ -1,4 +1,5 @@
 const DATA_URL = "data/all-sets.json";
+const SOLUTIONS_URL = "data/solutions.json";
 const STORAGE_KEY = "cat-dilr-mock-progress-v1";
 
 const state = {
@@ -28,16 +29,28 @@ init();
 async function init() {
   bindEvents();
   try {
-    const response = await fetch(DATA_URL);
-    if (!response.ok) throw new Error(`Question bank failed to load (${response.status})`);
-    const data = await response.json();
+    const [dataResponse, solutionsResponse] = await Promise.all([fetch(DATA_URL), fetch(SOLUTIONS_URL)]);
+    if (!dataResponse.ok) throw new Error(`Question bank failed to load (${dataResponse.status})`);
+    if (!solutionsResponse.ok) throw new Error(`Solutions failed to load (${solutionsResponse.status})`);
+    const [data, solutions] = await Promise.all([dataResponse.json(), solutionsResponse.json()]);
     validateData(data);
+    attachSolutions(data, solutions);
     state.sets = data.sets;
     renderHome();
     showView("homeView");
   } catch (error) {
     elements.loadingView.innerHTML = `<h1>Question bank unavailable</h1><p>${escapeHtml(error.message)}</p>`;
   }
+}
+
+function attachSolutions(data, solutions) {
+  data.sets.forEach((set) => {
+    set.questions.forEach((question) => {
+      const solution = solutions?.sets?.[set.set_id]?.questions?.[question.number];
+      if (!solution) throw new Error(`Verified solution missing for ${set.set_id} question ${question.number}`);
+      question.solution = solution;
+    });
+  });
 }
 
 function validateData(data) {
@@ -252,7 +265,25 @@ function renderReviewFeedback(question) {
   const answer = state.answers[question.number];
   const correct = isCorrect(question, answer);
   const shownAnswer = question.correct_option ? `${question.correct_option} — ${question.correct_answer}` : question.correct_answer;
-  elements.reviewFeedback.innerHTML = `<strong>${correct ? "Correct" : "Correct answer: " + escapeHtml(shownAnswer)}</strong><br>${escapeHtml(question.solution?.explanation || "No written explanation is available in the source.")}`;
+  elements.reviewFeedback.innerHTML = "";
+  const result = document.createElement("strong");
+  result.textContent = correct ? "Correct" : `Correct answer: ${shownAnswer}`;
+  const verification = document.createElement("p");
+  verification.className = `solution-verification ${question.solution.verification}`;
+  verification.textContent = question.solution.verification === "agreed"
+    ? "Verified independently: 2IIM and T.I.M.E. agree."
+    : `Source disagreement: ${question.solution.disagreement_note}`;
+  const steps = document.createElement("ol");
+  steps.className = "solution-steps";
+  question.solution.steps.forEach((step) => {
+    const item = document.createElement("li");
+    item.textContent = step;
+    steps.appendChild(item);
+  });
+  const conclusion = document.createElement("p");
+  conclusion.className = "solution-conclusion";
+  conclusion.textContent = question.solution.conclusion;
+  elements.reviewFeedback.append(result, verification, steps, conclusion);
 }
 
 function navigateQuestion(delta) {
@@ -311,7 +342,27 @@ function enterReviewMode() {
 function isCorrect(question, answer) {
   if (answer == null || answer === "") return false;
   if (question.correct_option) return normalize(answer) === normalize(question.correct_option);
-  return normalize(answer) === normalize(question.correct_answer);
+  const actual = parseNumericAnswer(answer);
+  const expected = parseNumericAnswer(question.correct_answer);
+  return actual != null && expected != null && Math.abs(actual - expected) <= 1e-9;
+}
+
+function parseNumericAnswer(value) {
+  let text = String(value ?? "").trim().toLowerCase().replace(/[−–—]/g, "-");
+  text = text
+    .replace(/^(?:₹|rs\.?|inr)\s*/i, "")
+    .replace(/\s*(?:%|percent|flights?|flats?|outcomes?|minutes?|lakhs?|crores?)\.?$/i, "")
+    .replace(/,/g, "")
+    .trim();
+  const numberPattern = "[+-]?(?:\\d+(?:\\.\\d*)?|\\.\\d+)(?:e[+-]?\\d+)?";
+  const fraction = text.match(new RegExp(`^(${numberPattern})\\s*\\/\\s*(${numberPattern})$`, "i"));
+  if (fraction) {
+    const denominator = Number(fraction[2]);
+    return denominator === 0 ? null : Number(fraction[1]) / denominator;
+  }
+  if (!new RegExp(`^${numberPattern}$`, "i").test(text)) return null;
+  const number = Number(text);
+  return Number.isFinite(number) ? number : null;
 }
 
 function saveAttempt(setId, result) {
